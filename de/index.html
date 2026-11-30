@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heat Dip - Saunowanie – Sauna-App für Garmin</title>
+  <meta name="description" content="Heat Dip - Saunowanie ist eine Garmin-App für Saunagänge: Runden aus Hitze, Abkühlung und Pause, Herzfrequenz, Saunatemperatur, Trinkerinnerungen und Speichern in Garmin Connect. 14 Tage kostenlos, danach einmalig 2,99 $. Läuft auf über 130 Garmin-Uhren.">
+  <meta name="author" content="Łukasz Pszenny">
+  <meta name="theme-color" content="#140a07">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heat Dip - Saunowanie">
+  <meta property="og:title" content="Heat Dip - Saunowanie – Sauna-App für Garmin">
+  <meta property="og:description" content="Heat Dip - Saunowanie ist eine Garmin-App für Saunagänge: Runden aus Hitze, Abkühlung und Pause, Herzfrequenz, Saunatemperatur, Trinkerinnerungen und Speichern in Garmin Connect. 14 Tage kostenlos, danach einmalig 2,99 $. Läuft auf über 130 Garmin-Uhren.">
+  <meta property="og:url" content="https://lukaszpszenny.github.io/HeatDip/de/">
+  <meta property="og:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-de.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Heat Dip - Saunowanie – Sauna-App für Garmin">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="hu_HU">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="lt_LT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heat Dip - Saunowanie – Sauna-App für Garmin">
+  <meta name="twitter:description" content="Heat Dip - Saunowanie ist eine Garmin-App für Saunagänge: Runden aus Hitze, Abkühlung und Pause, Herzfrequenz, Saunatemperatur, Trinkerinnerungen und Speichern in Garmin Connect. 14 Tage kostenlos, danach einmalig 2,99 $. Läuft auf über 130 Garmin-Uhren.">
+  <meta name="twitter:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-de.jpg">
+  <meta name="twitter:image:alt" content="Heat Dip - Saunowanie – Sauna-App für Garmin">
+  <link rel="canonical" href="https://lukaszpszenny.github.io/HeatDip/de/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://lukaszpszenny.github.io/HeatDip/sitemap.xml">
+  <link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Heat Dip - Saunowanie">
+  <link rel="alternate" hreflang="en" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="alternate" hreflang="pl" href="https://lukaszpszenny.github.io/HeatDip/pl/">
+  <link rel="alternate" hreflang="de" href="https://lukaszpszenny.github.io/HeatDip/de/">
+  <link rel="alternate" hreflang="cs" href="https://lukaszpszenny.github.io/HeatDip/cs/">
+  <link rel="alternate" hreflang="sk" href="https://lukaszpszenny.github.io/HeatDip/sk/">
+  <link rel="alternate" hreflang="fi" href="https://lukaszpszenny.github.io/HeatDip/fi/">
+  <link rel="alternate" hreflang="nb" href="https://lukaszpszenny.github.io/HeatDip/nb/">
+  <link rel="alternate" hreflang="sv" href="https://lukaszpszenny.github.io/HeatDip/sv/">
+  <link rel="alternate" hreflang="es" href="https://lukaszpszenny.github.io/HeatDip/es/">
+  <link rel="alternate" hreflang="ru" href="https://lukaszpszenny.github.io/HeatDip/ru/">
+  <link rel="alternate" hreflang="uk" href="https://lukaszpszenny.github.io/HeatDip/uk/">
+  <link rel="alternate" hreflang="da" href="https://lukaszpszenny.github.io/HeatDip/da/">
+  <link rel="alternate" hreflang="fr" href="https://lukaszpszenny.github.io/HeatDip/fr/">
+  <link rel="alternate" hreflang="nl" href="https://lukaszpszenny.github.io/HeatDip/nl/">
+  <link rel="alternate" hreflang="hu" href="https://lukaszpszenny.github.io/HeatDip/hu/">
+  <link rel="alternate" hreflang="it" href="https://lukaszpszenny.github.io/HeatDip/it/">
+  <link rel="alternate" hreflang="lt" href="https://lukaszpszenny.github.io/HeatDip/lt/">
+  <link rel="alternate" hreflang="x-default" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261130a">
+  <script>
+  (function () {
+    var LANGS = ["en", "pl", "de", "cs", "sk", "fi", "nb", "sv", "es", "ru", "uk", "da", "fr", "nl", "hu", "it", "lt"];
+    var parts = location.pathname.split("/").filter(Boolean);
+    if (parts.length && parts[parts.length - 1] === "index.html") parts.pop();
+    // drop language folder
+    if (parts.length && LANGS.indexOf(parts[parts.length - 1]) !== -1) parts.pop();
+    // drop trailing known leaf folders for this page? keep host+repo root only
+    var rootUrl = location.origin + "/" + (parts.length ? parts.join("/") + "/" : "");
+    // For GitHub project pages the last remaining part is the repo name; that's correct.
+    function abs(lang, rel) {
+      var base = (!lang || lang === "en" || lang === "x-default") ? rootUrl : rootUrl + lang + "/";
+      return base + (rel || "");
+    }
+    // Static hreflang already has full URLs; leave them when opened as a file.
+    if (location.protocol === "file:") return;
+  })();
+  </script>
+    <link rel="preload" as="image" type="image/webp" href="../assets/img/gallery/en/venu/start.webp" fetchpriority="high">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Heat Dip - Saunowanie",
+  "alternateName": [
+    "Heat Dip",
+    "Sauna"
+  ],
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Garmin Connect IQ",
+  "offers": {
+    "@type": "Offer",
+    "price": "2.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/PreOrder",
+    "description": "einmalig, plus MwSt., wo sie anfällt · 14 Tage kostenlos testen"
+  },
+  "url": "https://lukaszpszenny.github.io/HeatDip/de/",
+  "isAccessibleForFree": false,
+  "description": "Heat Dip - Saunowanie ist eine Garmin-App für Saunagänge: Runden aus Hitze, Abkühlung und Pause, Herzfrequenz, Saunatemperatur, Trinkerinnerungen und Speichern in Garmin Connect. 14 Tage kostenlos, danach einmalig 2,99 $. Läuft auf über 130 Garmin-Uhren.",
+  "author": {
+    "@type": "Person",
+    "name": "Łukasz Pszenny",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bydgoszcz",
+      "addressCountry": "PL"
+    }
+  },
+  "inLanguage": [
+    "en",
+    "pl",
+    "de",
+    "cs",
+    "sk",
+    "fi",
+    "nb",
+    "sv",
+    "es",
+    "ru",
+    "uk",
+    "da",
+    "fr",
+    "nl",
+    "hu",
+    "it",
+    "lt"
+  ],
+  "featureList": [
+    "Sauna, Abkühlung und Pause",
+    "Herzfrequenz, live",
+    "Saunatemperatur",
+    "Gespeichert in Garmin Connect",
+    "Sicherheitswerkzeuge",
+    "Verlauf und Kontrast"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie installiere ich die App?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wenn Heat Dip im Connect IQ Store ist, installiere sie über die Connect-IQ-App auf dem Telefon — nicht über Google Play oder den Apple App Store. Auf der Uhr findest du Heat Dip in der Liste der Aktivitäten / Apps. Bis dahin hinterlasse unten deine E-Mail — du bekommst eine Nachricht, wenn sie verfügbar ist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktionieren die 14 Tage Test und die 2,99 $?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alle Funktionen sind enthalten. Die volle App kannst du 14 Tage kostenlos nutzen. Danach hält eine einmalige Zahlung von 2,99 $ (plus MwSt., falls sie anfällt) alles frei. Es gibt kein Abo und keine separate Pro-Version. Die Zahlung läuft über KiezelPay auf dem Telefon — mit Karte oder PayPal, unter kzl.io/heat-dip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert der KiezelPay-Freischaltcode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wenn du die App nach der Testphase behalten willst, zeigt die Uhr einen 6-stelligen Code. Gib ihn unter kzl.io/heat-dip ein und zahle einmal mit Karte oder PayPal. Halte das Telefon in der Nähe, mit Garmin Connect und eingeschaltetem Bluetooth — die Uhr wird über diese Verbindung freigeschaltet, meist innerhalb weniger Minuten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wo sind meine Daten in Garmin Connect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Öffne die Aktivität, gehe zum Tab Statistik und scrolle zum Bereich Connect IQ. Dort stehen Herzfrequenz, Saunatemperatur, Runden, Zeit in der Hitze und Zeit in den Pausen. Die Kacheln auf der Übersicht legt Garmin fest — die App kann sie nicht ändern."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Misst die Uhr die Körpertemperatur oder die Saunaluft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Die Uhr misst keine Körpertemperatur, und der eingebaute Sensor darf nicht als Lufttemperatur einer 80–100 °C heißen Kabine gelesen werden — er misst die Uhr selbst, erwärmt durch Haut und die Luft um das Gehäuse. In Heat Dip gibst du die Saunatemperatur selbst ein oder nutzt einen gekoppelten Garmin Tempe. Eine Handgelenktemperatur wird, wenn sie erscheint, auch so bezeichnet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist mit Kalorien?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kalorien schätzt die Uhr aus der Herzfrequenz, Heat Dip rechnet sie nicht selbst aus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Geht das auch ohne Telefon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Die Aufzeichnung läuft auf der Uhr, das Telefon kann in der Tasche bleiben. Die Aktivität wird mit Garmin Connect synchronisiert, sobald die Uhr das nächste Mal mit dem Telefon verbunden ist. Das Telefon brauchst du zur Installation und zur Zahlung nach der Testphase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Uhren werden unterstützt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mehr als 130 Garmin-Uhren mit Connect IQ 3.0 oder neuer: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover und mehr. Sehr alte Modelle wie der Forerunner 920XT werden nicht unterstützt. Prüfe dein Modell."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie passt Heat Dip zu Cold Dip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es sind Schwester-Apps. Heat Dip hält die Hitze fest: Sauna, Abkühlung und Pause. Cold Dip hält ein richtiges Eisbad, ein kaltes Becken oder Winterschwimmen fest. Für die Kontrasttherapie nutzt du beide — die Hitze hier, die Kälte in Cold Dip. Cold Dip ist bereits im Connect IQ Store."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="../de/" aria-label="Heat Dip">
+        <img src="../assets/img/logo.webp" width="36" height="36" alt="" decoding="async">
+        Heat Dip
+      </a>
+      <nav class="nav">
+        <a href="#features">Funktionen</a>
+        <a class="nav-pro" href="#price">Preis</a>
+        <a href="#watches">Uhren</a>
+        <a href="#howto">So geht’s</a>
+        <a href="#guides">Ratgeber</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+      <a class="header-cta" data-store-soon href="#notify">Demnächst</a><a class="header-cta" data-store hidden href="#" rel="noopener" target="_blank">App holen</a>
+      <details class="lang">
+        <summary aria-label="Sprache: Deutsch"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13"><span>Deutsch</span></summary>
+        <ul class="lang-panel"><li><a href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a></li><li><a href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a></li><li><a href="../de/" hreflang="de" lang="de" aria-current="page"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a></li><li><a href="../cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a></li><li><a href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a></li><li><a href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a></li><li><a href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a></li><li><a href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a></li><li><a href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a></li><li><a href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a></li><li><a href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a></li><li><a href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a></li><li><a href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a></li><li><a href="../hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a></li><li><a href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a></li><li><a href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a></li></ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge" data-store-soon>Demnächst im Connect IQ Store</span>
+          <div class="hero-title"><h1>Heat Dip - Saunowanie<span class="hero-keyword"> – Saunagänge für Garmin</span></h1></div>
+          <p class="tagline">Saunarunden richtig gemessen — Hitze, Abkühlung und Pause, gespeichert als Sauna-Aktivität, nicht als Training, das deine Trainingsbelastung aufbläht.</p>
+          <div class="cta-row">
+            <a class="btn btn-xl" data-store-soon href="#notify"><span class="btn-main">Demnächst</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-xl" data-store hidden href="#" rel="noopener" target="_blank"><span class="btn-main">App holen</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-ghost" href="#price">14 Tage testen, dann 2,99 $</a>
+          </div>
+          <p class="hero-proof"><a href="#sister">Die Schwester-App zu Cold Dip, der Eisbaden-App für Garmin.</a></p>
+          <p class="search-note">Oder suche in der Connect-IQ-App auf dem Telefon nach „Heat Dip“ — sobald die App im Store ist.</p>
+          <p class="byline">Empfohlen von Łukasz Pszenny aus Bydgoszcz, Polen.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie auf einer Garmin Venu 2 Plus: Startbildschirm mit der 14-Tage-Testphase" fetchpriority="high" decoding="async">
+            <figcaption>Bereit zum Start</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Timer und Herzfrequenz in einer Saunarunde" loading="lazy" decoding="async">
+            <figcaption>In der Sauna</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Zusammenfassung vor dem Speichern in Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Zusammenfassung</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap"><p class="search-note">Aufgenommen im Garmin-Simulator (Venu 2 Plus). Die Bilder zeigen die englische Oberfläche; die App folgt automatisch der Uhrensprache.</p></div>
+    </section>
+
+    <section id="sister" class="sister-band" aria-label="Cold Dip">
+      <div class="wrap">
+        <a class="sister-link" href="https://lukaszpszenny.github.io/ColdDip/de/" rel="noopener" target="_blank">
+          <figure class="sister-mark">
+            <img src="../assets/img/colddip-logo.webp" width="64" height="64" alt="Cold Dip" decoding="async">
+          </figure>
+          <div>
+            <p class="sister-kicker">Kontrasttherapie</p>
+            <p class="sister-line">Hitze in Heat Dip, Kälte in Cold Dip — Sauna plus Eisbaden, sauber auf der Garmin festgehalten.</p>
+            <span class="btn btn-ghost">Cold Dip ansehen</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2 class="sec-title">Was die App kann</h2>
+        <p class="sec-lead">Gebaut für den Saunabesuch, nicht fürs Fitnessstudio. Alle Funktionen sind enthalten — es gibt keine separate Pro-Version.</p>
+        <div class="features">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14"/><path d="M5 12h14"/><path d="M5 17h14"/><circle cx="9" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="15" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Sauna, Abkühlung und Pause</h3>
+            <p>Ein Timer für jede Phase, ein Rundenzähler, Zeit in der Hitze und Zeit für den ganzen Besuch. Phasen wechselst du mit LAP oder der Zurück-Taste. Große Ziffern, auch in der heißen Kabine lesbar.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg></div>
+            <h3>Herzfrequenz, live</h3>
+            <p>Herzfrequenz auf der Uhr, dazu Durchschnitt und Maximum für die Sitzung und die letzte Runde. Optional Herzfrequenzzonen und Warnungen aus deinem Garmin-Profil.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5V6.2a2.2 2.2 0 1 1 4 0V13.5a3.5 3.5 0 1 1-4 0z"/><circle cx="12" cy="16.5" r="1.3" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Saunatemperatur</h3>
+            <p>Du trägst die Kabinentemperatur in °C oder °F ein — sie wird gemerkt. Du kannst einen Garmin Tempe nutzen. Der Sensor in der Uhr selbst wird nur als Handgelenktemperatur gezeigt, nie als „90 °C Saunaluft“.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+            <h3>Gespeichert in Garmin Connect</h3>
+            <p>Die Sitzung wird als Sauna-Aktivität gespeichert (Meditation, mit Training als Fallback), mit Runden für jede Phase und den wichtigsten Angaben im Connect-IQ-Bereich — nicht als Cardio, das die Trainingsbelastung aufbläht.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9.5C7.4 20.4 4 17 4 12V6l8-3z"/></svg></div>
+            <h3>Sicherheitswerkzeuge</h3>
+            <p>Ein Hinweis zur Hitze beim ersten Start, ein Zeitlimit in der Hitze, das du selbst setzt (ein Timer, keine medizinische Beratung), Trinkerinnerungen und ein Modus, in dem die Uhr vor der Kabine bleibt, während der Timer weiterläuft.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Verlauf und Kontrast</h3>
+            <p>Ein Verlauf deiner Sitzungen, Wochenziele und Rekorde. Ein Kontrastprotokoll — Sauna, dann Abkühlung oder Dusche, dann Pause — und ein Hinweis auf Cold Dip, wenn du ein richtiges Eisbad willst.</p>
+          </article>
+        </div>
+        <div class="compat">
+          <h3>17 Sprachen</h3>
+          <p>Deutsch, Englisch, Polnisch, Tschechisch, Slowakisch, Finnisch, Norwegisch, Schwedisch, Spanisch, Russisch, Ukrainisch, Dänisch, Französisch, Niederländisch, Ungarisch, Italienisch und Litauisch. Die App folgt automatisch der Sprache deiner Uhr.</p>
+          <div class="pill-row">
+<a class="pill" href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a>
+<a class="pill" href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a>
+<a class="pill" href="../de/" hreflang="de" lang="de"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a>
+<a class="pill" href="../cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a>
+<a class="pill" href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a>
+<a class="pill" href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a>
+<a class="pill" href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a>
+<a class="pill" href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a>
+<a class="pill" href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a>
+<a class="pill" href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a>
+<a class="pill" href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a>
+<a class="pill" href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a>
+<a class="pill" href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a>
+<a class="pill" href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a>
+<a class="pill" href="../hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a>
+<a class="pill" href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a>
+<a class="pill" href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a>
+          </div>
+        </div>
+        <div class="compat">
+          <h3 data-compat-title data-compat-live="Läuft auf über 130 Garmin-Uhren">Läuft auf über 130 Garmin-Uhren</h3>
+          <p>Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover und mehr. Nicht unterstützt: sehr alte Uhren wie der Forerunner 920XT (Connect IQ 1.x).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howto" class="howto" data-mfold="Alle Schritte zeigen">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">So geht’s</h2>
+        <p class="sec-lead">Ein paar Dinge, die nach der Installation oft gefragt werden.</p>
+        <div class="howto-video">
+          <div class="howto-steps">
+            <h3>Auf der Uhr</h3>
+            <ol>
+            <li>Öffne Heat Dip. Beim ersten Mal lies den Hinweis zur Hitze und drücke START, wenn du ihn verstanden hast.</li>
+            <li>Stelle bei Bedarf die Saunatemperatur ein und drücke START, um den Besuch zu beginnen.</li>
+            <li><b>Sauna</b>: in der Hitze laufen Timer und Herzfrequenz. Drücke LAP, wenn du zum Abkühlen hinausgehst.</li>
+            <li><b>Abkühlung</b>: Dusche, Schnee, ein kurzes Eintauchen oder einfach kühlere Luft — du entscheidest. Drücke LAP zum Ausruhen oder gehe zurück in die Sauna zur nächsten Runde.</li>
+            <li><b>Pause</b>, dann die nächste Runde. Die App zählt Runden und Zeit in der Hitze.</li>
+            <li>Du kannst die Uhr knapp vor der Kabinentür lassen: der Timer läuft weiter, und die Herzfrequenz kommt zurück, wenn du die Uhr wieder anlegst.</li>
+            <li><b>Beenden</b> und <b>Speichern</b>. Die Aktivität landet in Garmin Connect als Saunasitzung.</li>
+            <li>Vom Startbildschirm aus öffnest du das Menü: Temperatur, Trinken, Zeitlimits in der Hitze, Herzfrequenzzonen und Verlauf.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary><h3>Wie installiere ich die App?</h3></summary>
+            <p class="answer">Wenn Heat Dip im Connect IQ Store ist, installiere sie über die Connect-IQ-App auf dem Telefon — nicht über Google Play oder den Apple App Store. Auf der Uhr findest du Heat Dip in der Liste der Aktivitäten / Apps. Bis dahin hinterlasse unten deine E-Mail — du bekommst eine Nachricht, wenn sie verfügbar ist.</p>
+          </details>
+          <details>
+            <summary><h3>Wie funktionieren die 14 Tage Test und die 2,99 $?</h3></summary>
+            <p class="answer">Alle Funktionen sind enthalten. Die volle App kannst du 14 Tage kostenlos nutzen. Danach hält eine einmalige Zahlung von 2,99 $ (plus MwSt., falls sie anfällt) alles frei. Es gibt kein Abo und keine separate Pro-Version. Die Zahlung läuft über KiezelPay auf dem Telefon — mit Karte oder PayPal, unter <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Wie funktioniert der KiezelPay-Freischaltcode?</h3></summary>
+            <p class="answer">Wenn du die App nach der Testphase behalten willst, zeigt die Uhr einen 6-stelligen Code. Gib ihn unter <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> ein und zahle einmal mit Karte oder PayPal. Halte das Telefon in der Nähe, mit Garmin Connect und eingeschaltetem Bluetooth — die Uhr wird über diese Verbindung freigeschaltet, meist innerhalb weniger Minuten.</p>
+          </details>
+          <details>
+            <summary><h3>Wo sind meine Daten in Garmin Connect?</h3></summary>
+            <p class="answer">Öffne die Aktivität, gehe zum Tab Statistik und scrolle zum Bereich Connect IQ. Dort stehen Herzfrequenz, Saunatemperatur, Runden, Zeit in der Hitze und Zeit in den Pausen. Die Kacheln auf der Übersicht legt Garmin fest — die App kann sie nicht ändern.</p>
+          </details>
+          <details>
+            <summary><h3>Misst die Uhr die Körpertemperatur oder die Saunaluft?</h3></summary>
+            <p class="answer">Nein. Die Uhr misst keine Körpertemperatur, und der eingebaute Sensor darf nicht als Lufttemperatur einer 80–100 °C heißen Kabine gelesen werden — er misst die Uhr selbst, erwärmt durch Haut und die Luft um das Gehäuse. In Heat Dip gibst du die Saunatemperatur selbst ein oder nutzt einen gekoppelten Garmin Tempe. Eine Handgelenktemperatur wird, wenn sie erscheint, auch so bezeichnet.</p>
+          </details>
+          <details>
+            <summary><h3>Darf ich meine Garmin in der Sauna tragen?</h3></summary>
+            <p class="answer">Die Saunaluft ist oft heißer als der Temperaturbereich, den Garmin für die Uhr angibt. Viele lassen die Uhr knapp vor der Tür — Heat Dip hat dafür einen Modus, und der Timer läuft weiter. Wenn du sie in der Kabine trägst, tust du das auf eigenes Risiko. Siehe den Ratgeber: <a href="../de/ratgeber/garmin-in-der-sauna-tragen.html">Darf man eine Garmin in der Sauna tragen?</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Was ist mit Kalorien?</h3></summary>
+            <p class="answer">Kalorien schätzt die Uhr aus der Herzfrequenz, Heat Dip rechnet sie nicht selbst aus.</p>
+          </details>
+          <details>
+            <summary><h3>Geht das auch ohne Telefon?</h3></summary>
+            <p class="answer">Ja. Die Aufzeichnung läuft auf der Uhr, das Telefon kann in der Tasche bleiben. Die Aktivität wird mit Garmin Connect synchronisiert, sobald die Uhr das nächste Mal mit dem Telefon verbunden ist. Das Telefon brauchst du zur Installation und zur Zahlung nach der Testphase.</p>
+          </details>
+          <details>
+            <summary><h3>Welche Uhren werden unterstützt?</h3></summary>
+            <p class="answer">Mehr als 130 Garmin-Uhren mit Connect IQ 3.0 oder neuer: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover und mehr. Sehr alte Modelle wie der Forerunner 920XT werden nicht unterstützt. Prüfe dein Modell.</p>
+          </details>
+          <details>
+            <summary><h3>Wie passt Heat Dip zu Cold Dip?</h3></summary>
+            <p class="answer">Es sind Schwester-Apps. Heat Dip hält die Hitze fest: Sauna, Abkühlung und Pause. Cold Dip hält ein richtiges Eisbad, ein kaltes Becken oder Winterschwimmen fest. Für die Kontrasttherapie nutzt du beide — die Hitze hier, die Kälte in Cold Dip. Cold Dip ist bereits im Connect IQ Store.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="watches"
+      data-i18n-supported="Unterstützt"
+      data-i18n-copy="Kopieren"
+      data-i18n-copied="Kopiert"
+      data-i18n-gmail="Per Gmail schreiben"
+      data-i18n-more="Noch {n} Treffer — tippe etwas weiter, um die Liste einzugrenzen."
+      data-i18n-not-found="Dieses Modell steht nicht auf der Liste."
+      data-i18n-not-found-body="Heat Dip läuft nur auf Garmin-Uhren mit Connect IQ 3.0 oder neuer."
+      data-i18n-legacy="Das ist eine ältere Uhr mit Connect IQ 1.x oder 2.x, deshalb kann Heat Dip darauf nicht laufen. Es fehlen die nötigen Funktionen, und der Speicher reicht nicht."
+      data-i18n-ask="Fragen, ob dieses Modell ergänzt werden kann"
+      data-i18n-ask-subject="Heat Dip – wird diese Uhr unterstützt?"
+      data-i18n-empty="Tippe einen Modellnamen, um zu prüfen, ob er unterstützt wird.">
+      <div class="wrap">
+        <h2 class="sec-title">Läuft das auf deiner Uhr?</h2>
+        <p class="sec-lead">Suche dein Modell. Die Liste entspricht den 133 Uhren, die auch Cold Dip unterstützt.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Uhrenmodell</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="z. B. Venu 2 Plus oder Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Sehr alte Uhren mit Connect IQ 1.x, etwa der Forerunner 920XT, können nicht unterstützt werden.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Auf der Uhr</h2>
+        <p class="sec-lead">Vom Startbildschirm bis zur Zusammenfassung, aufgenommen auf einer Venu 2 Plus im Garmin-Simulator.</p>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie auf einer Garmin Venu 2 Plus: Startbildschirm mit der 14-Tage-Testphase" loading="lazy" decoding="async">
+            <figcaption>Bereit zum Start</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Timer und Herzfrequenz in einer Saunarunde" loading="lazy" decoding="async">
+            <figcaption>In der Sauna</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/cooling.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Abkühlphase, Timer und Trinkerinnerung" loading="lazy" decoding="async">
+            <figcaption>Abkühlung</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/temp.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Eingabe der Saunatemperatur" loading="lazy" decoding="async">
+            <figcaption>Saunatemperatur</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Zusammenfassung vor dem Speichern in Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Zusammenfassung</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/endmenu.webp" width="720" height="900" alt="Heat Dip auf einer Garmin Venu 2 Plus: Menü am Ende der Sitzung, Speichern in Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Sitzung speichern</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Mehr Sicherheitshinweise">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Sicher bleiben</h2>
+          <p class="sec-lead">Hitze ist ernst. Das sind allgemeine Hinweise, keine medizinische Beratung. Du entscheidest, wann du hineingehst und wann du herauskommst.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Temperaturgrenzen der Uhr</h3>
+              <p>Garmin-Uhren sind typischerweise für etwa 45–60 °C ausgelegt, je nach Modell. Saunaluft liegt oft bei 80–100 °C oder mehr. Hitze kann die Uhr beschädigen. Überlege, sie knapp vor der Kabine zu lassen — Heat Dip kann den Timer weiterlaufen lassen. Wenn du sie trägst, tust du das auf eigenes Risiko. Sieh in der Anleitung deines Modells nach.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nicht zu lange bleiben</h3>
+              <p>Geh hinaus, sobald du merkst, dass es Zeit ist — Schwindel, Übelkeit, starker Herzschlag, Verwirrung oder einfach das Gefühl, dass es reicht. Heat Dip kann dich an ein Zeitlimit in der Hitze erinnern, das du selbst setzt. Das ist ein Timer, kein Urteil, dass eine Zeit sicher ist. Die App sagt nie, dass Bleiben unbedenklich ist.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Trink Wasser</h3>
+              <p>In der Sauna verlierst du Flüssigkeit. Halte Wasser für die Pausen bereit. Die App kann dich erinnern zu trinken — in den Pausen oder nach der Sitzung. Das ersetzt keinen gesunden Menschenverstand und ist keine medizinische Beratung.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Kein Medizinprodukt</h3>
+              <p>Heat Dip ist eine Aufzeichnungs-App, kein Medizinprodukt, und sie gibt keine medizinische Beratung. Sie kann dir nicht sagen, ob ein Saunagang für dich sicher ist. Bei einer Vorerkrankung, in der Schwangerschaft oder wenn du unsicher bist, sprich zuerst mit einer Fachperson.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nicht allein, wenn es darauf ankommt</h3>
+              <p>Eine heiße Sauna und besonders der Kontrast mit sehr kaltem Wasser sind sicherer, wenn jemand helfen kann, falls etwas schiefgeht.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ruhig abkühlen</h3>
+              <p>Nach der Hitze kühle dich so ab, wie es zu dir passt — Dusche, kühlere Luft oder, wenn du schon weißt, was du tust, ein kurzes kaltes Bad. Lies den Ratgeber zu Sauna und Eisbaden, bevor du beides verbindest.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Deine Entscheidung, dein Risiko</h3>
+              <p>Beim ersten Start der App siehst du einen Hinweis zur Hitze und zu den Grenzen der Uhr. Die Nutzung der App und das Tragen einer Uhr in der Sauna erfolgen auf eigenes Risiko.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="pro-band" data-mfold="Alle Schritte zeigen">
+      <div class="wrap">
+        <div class="face-copy">
+          <span class="badge" data-store-soon>Demnächst im Connect IQ Store</span>
+          <h2 class="sec-title">Alle Funktionen enthalten</h2>
+          <p class="local-name">14 Tage kostenlos, danach eine einmalige Zahlung</p>
+          <p class="sec-lead">Es gibt keine Trennung in kostenlos und Pro. Du bekommst die volle App: Runden, Herzfrequenz, Temperatur, Verlauf, Sicherheitswerkzeuge, Kontrastprotokoll und alles andere auf dieser Seite.</p>
+          <p class="face-price">2,99 $ <small>einmalig, plus MwSt., wo sie anfällt · 14 Tage kostenlos testen</small></p>
+          <p class="cta-row">
+            <a class="btn btn-pro" href="#notify">14 Tage kostenlos, dann einmal 2,99 $</a>
+            <a class="btn" data-store hidden href="#">Im Connect IQ Store holen</a>
+            <a class="btn btn-ghost" data-unlock hidden href="#">Auf dem Telefon freischalten</a>
+          </p>
+          <p class="price-note">Zahlungen laufen über KiezelPay. Nach der Testphase zeigt die Uhr einen 6-stelligen Code. Gib ihn unter <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> auf dem Telefon ein und zahle einmal mit Karte oder PayPal. Halte das Telefon in der Nähe, mit Garmin Connect und eingeschaltetem Bluetooth: die App wird über diese Verbindung freigeschaltet, meist innerhalb weniger Minuten.</p>
+          <h3>Enthalten, für alle</h3>
+          <ul class="included-list">
+              <li>Timer für Sauna, Abkühlung und Pause sowie Rundenzähler</li>
+              <li>Live-Herzfrequenz, Durchschnitt, Maximum und optionale Zonenwarnungen</li>
+              <li>Saunatemperatur — eingegeben oder vom Tempe-Sensor</li>
+              <li>Ein Zeitlimit in der Hitze, das du selbst setzt, und Trinkerinnerungen</li>
+              <li>Modus „Uhr bleibt vor der Kabine“</li>
+              <li>Sitzung in Garmin Connect als Sauna-Aktivität gespeichert</li>
+              <li>Verlauf, Wochenziele und Rekorde</li>
+              <li>Kontrastprotokoll, mit Hinweis auf Cold Dip fürs Eisbad</li>
+              <li>17 Sprachen und über 130 Garmin-Uhren</li>
+              <li>Kein Abo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" data-mfold="Ältere Versionen">
+      <div class="wrap">
+        <h2 class="sec-title">Was ist neu</h2>
+        <p class="sec-lead">Die erste öffentliche Version ist unterwegs in den Connect IQ Store.</p>
+        <article class="card">
+          <h3>Version 1.0 — demnächst</h3>
+          <p>Die erste Veröffentlichung enthält den vollständigen Sitzungstimer, Herzfrequenz, Saunatemperatur, Verlauf, Sicherheitswerkzeuge, das Kontrastprotokoll und die 14-tägige Testphase, danach eine einmalige Freischaltung für 2,99 $. Diese Seite listet Änderungen, sobald die App im Store ist.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="guides">
+      <div class="wrap">
+        <h2 class="sec-title">Sauna-Ratgeber</h2>
+        <p class="sec-lead">Kurze, praktische Hinweise — allgemeine Tipps, keine medizinische Beratung.</p>
+        <div class="features">
+          <article class="card"><h3><a href="../de/ratgeber/garmin-in-der-sauna-tragen.html">Darf man eine Garmin in der Sauna tragen?</a></h3><p>Was die Temperaturgrenzen meist bedeuten und wie Heat Dip laufen kann, wenn die Uhr vor der Kabine bleibt.</p></article>
+          <article class="card"><h3><a href="../de/ratgeber/saunarunden-und-pausen.html">Saunarunden und Pausen</a></h3><p>So ist ein Besuch oft aufgebaut: Hitze, Abkühlung und Pause — und wie die Timer in der App helfen, ohne zu sagen, was „sicher“ ist.</p></article>
+          <article class="card"><h3><a href="../de/ratgeber/sauna-und-eisbaden.html">Sauna und Eisbaden</a></h3><p>Kontrasttherapie mit zwei Schwester-Apps: Heat Dip für die Hitze, Cold Dip für ein richtiges Eisbad.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="notify" class="request notify">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Sag Bescheid, wenn sie im Store ist</h2>
+          <p class="sec-lead">Heat Dip ist noch nicht im Connect IQ Store. Hinterlasse deine E-Mail, und ich schreibe einmal, wenn sie da ist — oder wenn eine Version für eine andere Uhr fertig ist.</p>
+          <form class="cd-form notify-form" data-cd-form="notify" novalidate
+            data-msg-ok="Danke! Ich schreibe dir, wenn es soweit ist."
+            data-msg-err="Senden hat nicht geklappt. Bitte noch einmal versuchen oder an lukasz.pszenny@gmail.com schreiben."
+            data-msg-email="Bitte eine gültige E-Mail-Adresse eingeben."
+            data-msg-pick="Bitte eine Option wählen."
+            data-msg-sending="Wird gesendet…">
+            <fieldset class="nf-platforms">
+              <legend>Worüber soll ich schreiben?</legend>
+              <label class="nf-chip"><input type="radio" name="platform" value="garmin" data-label="Garmin" checked><span>Garmin — wenn Heat Dip in Connect IQ ist</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="apple" data-label="Apple Watch"><span>Apple Watch</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="wearos" data-label="Wear OS"><span>Wear OS</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="inny" data-label="Other"><span>Eine andere Uhr</span></label>
+            </fieldset>
+            <div class="nf-fields">
+              <label class="nf-field"><span>E-Mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+              <label class="nf-field"><span>Uhrenmodell (optional)</span><input type="text" name="model" maxlength="120" autocomplete="off"></label>
+            </div>
+            <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn nf-submit">Bescheid sagen</button>
+            <p class="nf-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="search-note nf-privacy">Ich behalte die Adresse nur, um diese eine Nachricht zu schicken. Kein Newsletter. Schreib mir, und ich lösche sie. Lieber eine normale E-Mail? <a class="nf-mail" href="mailto:lukasz.pszenny@gmail.com?subject=Heat%20Dip%20%E2%80%93%20notify%20me">lukasz.pszenny@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clubs" class="clubs">
+      <div class="wrap">
+        <div class="clubs-box">
+          <div class="clubs-copy">
+            <h2 class="sec-title">Für Saunaclubs</h2>
+            <p class="sec-lead">Du betreibst eine Sauna, ein Spa oder einen Verein? Teile Heat Dip gern mit deinen Gästen. Text und Grafiken unten sind fertig zum Posten, sobald die App im Store ist.</p>
+            <label class="share-label" for="club-text">Text zum Kopieren</label>
+            <textarea id="club-text" class="share-text" rows="6" readonly>🧖 Saunagänge auf einer Garmin-Uhr? Heat Dip - Saunowanie misst Runden aus Hitze, Abkühlung und Pause, erfasst Herzfrequenz und Saunatemperatur und speichert den Besuch in Garmin Connect als Sauna-Aktivität. 14 Tage kostenlos, danach einmalig 2,99 $. Schwester-App zu Cold Dip, wenn nach der Hitze ein Eisbad folgt. 👉 https://lukaszpszenny.github.io/HeatDip/</textarea>
+            <p class="cta-row clubs-actions">
+              <button type="button" class="btn" data-copy-target="club-text">Text kopieren</button>
+              <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – sauna club&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">Schreib mir zu deinem Club</a>
+            </p>
+          </div>
+          <div class="clubs-media">
+            <a class="share-dl" href="../assets/img/share/og-de.jpg" download="heatdip-de-1200x630.jpg">
+              <img src="../assets/img/share/og-de.jpg" width="1200" height="630" alt="Heat Dip - Saunowanie – Sauna-App für Garmin" loading="lazy" decoding="async">
+              <span>⬇ Grafik 1200×630 herunterladen (Link-Post)</span>
+            </a>
+            <a class="share-dl share-dl-post" href="../assets/img/share/heatdip-post-de.jpg" download="heatdip-post-de.jpg">
+              <img src="../assets/img/share/heatdip-post-de.jpg" width="720" height="900" alt="Heat Dip - Saunowanie – Sauna-App für Garmin" loading="lazy" decoding="async">
+              <span>⬇ Grafik 4:5 herunterladen (Feed-Post)</span>
+            </a>
+          </div>
+        </div>
+        <div class="clubs-offers">
+          <article class="card clubs-offer">
+            <h3>Für den Umkleide- oder Aushang</h3>
+            <p>Nutze die Teilen-Grafiken oder schreib mir, wenn du ein Poster mit QR-Code möchtest, sobald die App öffentlich ist.</p>
+          </article>
+        </div>
+        <form class="cd-form club-form" data-cd-form="klub" novalidate
+          data-msg-ok="Danke! Ich antworte an die angegebene Adresse."
+          data-msg-err="Senden hat nicht geklappt. Bitte noch einmal versuchen oder an lukasz.pszenny@gmail.com schreiben."
+          data-msg-email="Bitte eine gültige E-Mail-Adresse eingeben."
+          data-msg-pick=""
+          data-msg-sending="Wird gesendet…">
+          <h3>Schreib mir zu deinem Club</h3>
+          <input type="hidden" name="platform" value="klub">
+          <div class="nf-fields">
+            <label class="nf-field"><span>E-Mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+            <label class="nf-field"><span>Name des Clubs oder der Sauna</span><input type="text" name="model" maxlength="120" autocomplete="organization"></label>
+          </div>
+          <label class="nf-field nf-field-wide"><span>Nachricht</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+          <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn nf-submit">Senden</button>
+          <p class="nf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="request" id="contact"
+      data-i18n-copy="Kopieren"
+      data-i18n-copied="Kopiert"
+      data-i18n-gmail="Per Gmail schreiben">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Heat Dip auf einer anderen Uhr?</h2>
+          <p class="sec-lead">Hast du eine Idee, eine Frage oder eine Uhr, die keine Garmin ist? Schreib mir und sag, welche Uhr du nutzt.</p>
+          <div class="interest-row">
+            <a class="btn" href="#notify" data-notify-platform="apple">Ich möchte sie auf der Apple Watch</a>
+            <a class="btn btn-ghost" href="#notify" data-notify-platform="inny">Ich nutze eine andere Uhr</a>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – another watch or an idea&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">E-Mail an Łukasz</a>
+            <a class="btn btn-ghost" data-store hidden href="#" rel="noopener" target="_blank">Eine Bewertung hinterlassen</a>
+          </div>
+          <p class="search-note">Sobald Heat Dip in Connect IQ ist, hilft eine Bewertung sehr — danke!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>© 2026 Łukasz Pszenny, Bydgoszcz, Polen</p>
+        <address><a href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip">lukasz.pszenny@gmail.com</a></address>
+      </div>
+      <p class="footer-guides">Sauna-Ratgeber: <a href="../de/ratgeber/garmin-in-der-sauna-tragen.html">Darf man eine Garmin in der Sauna tragen?</a> · <a href="../de/ratgeber/saunarunden-und-pausen.html">Saunarunden und Pausen</a> · <a href="../de/ratgeber/sauna-und-eisbaden.html">Sauna und Eisbaden</a> · <a href="../de/sauna-app-garmin/">Sauna-App für Garmin</a> · <a href="../de/datenschutz.html">Datenschutz</a> · <a href="https://lukaszpszenny.github.io/ColdDip/" rel="noopener" target="_blank">Cold Dip — Eisbaden und Winterschwimmen</a></p>
+      <p class="privacy" data-counter-text="Diese Website zählt Besuche anonym mit GoatCounter, ohne Cookies und ohne personenbezogene Daten — in deinem Browser wird nur eine Spracheinstellung gespeichert, wenn du sie änderst.">Heat Dip sammelt keine personenbezogenen Daten auf eigenen Servern. Deine Sitzungen bleiben auf der Uhr und nach der Synchronisierung in Garmin Connect. Zahlungen nach der Testphase laufen über KiezelPay. <span data-privacy-site>Diese Website verwendet keine Tracker und keine Analyse-Cookies — in deinem Browser wird nur eine Spracheinstellung gespeichert, wenn du sie änderst.</span></p>
+    </div>
+  </footer>
+  <script src="../assets/js/config.js?v=20261130a"></script>
+  <script src="../assets/js/devices.js?v=20261124p"></script>
+  <script src="../assets/js/app.js?v=20261130a"></script>
+  <script src="../assets/js/lang.js?v=20261130a"></script>
+  <script src="../assets/js/extras.js?v=20261130a"></script>
+</body>
+</html>

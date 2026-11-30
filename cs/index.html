@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heat Dip - Saunowanie – saunovací aplikace pro Garmin</title>
+  <meta name="description" content="Heat Dip - Saunowanie je aplikace pro hodinky Garmin na saunování: kola tepla, ochlazení a odpočinku, tep, teplota sauny, připomínky k pití a uložení do Garmin Connect. 14 dní zdarma, poté jednorázově 2,99 $. Funguje na více než 130 hodinkách Garmin.">
+  <meta name="author" content="Łukasz Pszenny">
+  <meta name="theme-color" content="#140a07">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heat Dip - Saunowanie">
+  <meta property="og:title" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <meta property="og:description" content="Heat Dip - Saunowanie je aplikace pro hodinky Garmin na saunování: kola tepla, ochlazení a odpočinku, tep, teplota sauny, připomínky k pití a uložení do Garmin Connect. 14 dní zdarma, poté jednorázově 2,99 $. Funguje na více než 130 hodinkách Garmin.">
+  <meta property="og:url" content="https://lukaszpszenny.github.io/HeatDip/cs/">
+  <meta property="og:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-cs.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="hu_HU">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="lt_LT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <meta name="twitter:description" content="Heat Dip - Saunowanie je aplikace pro hodinky Garmin na saunování: kola tepla, ochlazení a odpočinku, tep, teplota sauny, připomínky k pití a uložení do Garmin Connect. 14 dní zdarma, poté jednorázově 2,99 $. Funguje na více než 130 hodinkách Garmin.">
+  <meta name="twitter:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-cs.jpg">
+  <meta name="twitter:image:alt" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <link rel="canonical" href="https://lukaszpszenny.github.io/HeatDip/cs/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://lukaszpszenny.github.io/HeatDip/sitemap.xml">
+  <link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Heat Dip - Saunowanie">
+  <link rel="alternate" hreflang="en" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="alternate" hreflang="pl" href="https://lukaszpszenny.github.io/HeatDip/pl/">
+  <link rel="alternate" hreflang="de" href="https://lukaszpszenny.github.io/HeatDip/de/">
+  <link rel="alternate" hreflang="cs" href="https://lukaszpszenny.github.io/HeatDip/cs/">
+  <link rel="alternate" hreflang="sk" href="https://lukaszpszenny.github.io/HeatDip/sk/">
+  <link rel="alternate" hreflang="fi" href="https://lukaszpszenny.github.io/HeatDip/fi/">
+  <link rel="alternate" hreflang="nb" href="https://lukaszpszenny.github.io/HeatDip/nb/">
+  <link rel="alternate" hreflang="sv" href="https://lukaszpszenny.github.io/HeatDip/sv/">
+  <link rel="alternate" hreflang="es" href="https://lukaszpszenny.github.io/HeatDip/es/">
+  <link rel="alternate" hreflang="ru" href="https://lukaszpszenny.github.io/HeatDip/ru/">
+  <link rel="alternate" hreflang="uk" href="https://lukaszpszenny.github.io/HeatDip/uk/">
+  <link rel="alternate" hreflang="da" href="https://lukaszpszenny.github.io/HeatDip/da/">
+  <link rel="alternate" hreflang="fr" href="https://lukaszpszenny.github.io/HeatDip/fr/">
+  <link rel="alternate" hreflang="nl" href="https://lukaszpszenny.github.io/HeatDip/nl/">
+  <link rel="alternate" hreflang="hu" href="https://lukaszpszenny.github.io/HeatDip/hu/">
+  <link rel="alternate" hreflang="it" href="https://lukaszpszenny.github.io/HeatDip/it/">
+  <link rel="alternate" hreflang="lt" href="https://lukaszpszenny.github.io/HeatDip/lt/">
+  <link rel="alternate" hreflang="x-default" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261130a">
+  <script>
+  (function () {
+    var LANGS = ["en", "pl", "de", "cs", "sk", "fi", "nb", "sv", "es", "ru", "uk", "da", "fr", "nl", "hu", "it", "lt"];
+    var parts = location.pathname.split("/").filter(Boolean);
+    if (parts.length && parts[parts.length - 1] === "index.html") parts.pop();
+    // drop language folder
+    if (parts.length && LANGS.indexOf(parts[parts.length - 1]) !== -1) parts.pop();
+    // drop trailing known leaf folders for this page? keep host+repo root only
+    var rootUrl = location.origin + "/" + (parts.length ? parts.join("/") + "/" : "");
+    // For GitHub project pages the last remaining part is the repo name; that's correct.
+    function abs(lang, rel) {
+      var base = (!lang || lang === "en" || lang === "x-default") ? rootUrl : rootUrl + lang + "/";
+      return base + (rel || "");
+    }
+    // Static hreflang already has full URLs; leave them when opened as a file.
+    if (location.protocol === "file:") return;
+  })();
+  </script>
+    <link rel="preload" as="image" type="image/webp" href="../assets/img/gallery/en/venu/start.webp" fetchpriority="high">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Heat Dip - Saunowanie",
+  "alternateName": [
+    "Heat Dip",
+    "Saunování",
+    "Sauna"
+  ],
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Garmin Connect IQ",
+  "offers": {
+    "@type": "Offer",
+    "price": "2.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/PreOrder",
+    "description": "jednorázově, plus DPH tam, kde se uplatňuje · 14 dní zdarma"
+  },
+  "url": "https://lukaszpszenny.github.io/HeatDip/cs/",
+  "isAccessibleForFree": false,
+  "description": "Heat Dip - Saunowanie je aplikace pro hodinky Garmin na saunování: kola tepla, ochlazení a odpočinku, tep, teplota sauny, připomínky k pití a uložení do Garmin Connect. 14 dní zdarma, poté jednorázově 2,99 $. Funguje na více než 130 hodinkách Garmin.",
+  "author": {
+    "@type": "Person",
+    "name": "Łukasz Pszenny",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bydgoszcz",
+      "addressCountry": "PL"
+    }
+  },
+  "inLanguage": [
+    "en",
+    "pl",
+    "de",
+    "cs",
+    "sk",
+    "fi",
+    "nb",
+    "sv",
+    "es",
+    "ru",
+    "uk",
+    "da",
+    "fr",
+    "nl",
+    "hu",
+    "it",
+    "lt"
+  ],
+  "featureList": [
+    "Sauna, ochlazení a odpočinek",
+    "Tep naživo",
+    "Teplota sauny",
+    "Uloženo v Garmin Connect",
+    "Nástroje pro bezpečnost",
+    "Historie a kontrast"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jak aplikaci nainstaluji?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Až bude Heat Dip v obchodě Connect IQ, nainstalujte ji z aplikace Connect IQ v telefonu — ne z Google Play ani z App Store. Na hodinkách najdete Heat Dip v seznamu aktivit / aplikací. Do té doby zanechte e-mail ve formuláři níže a dostanete jednu zprávu, až bude k dispozici."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak funguje 14denní zkouška a platba 2,99 $?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Všechny funkce jsou v ceně. Plnou aplikaci můžete 14 dní používat zdarma. Poté jednorázových 2,99 $ (plus DPH, pokud se uplatňuje) nechá vše odemčené. Není žádné předplatné ani samostatná verze Pro. Platba probíhá přes KiezelPay v telefonu — kartou nebo PayPalem, na kzl.io/heat-dip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak funguje odemykací kód KiezelPay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Když chcete aplikaci po zkušební době ponechat, hodinky ukážou 6místný kód. Zadejte ho na kzl.io/heat-dip a zaplaťte jednou kartou nebo PayPalem. Mějte telefon poblíž, s Garmin Connect a zapnutým Bluetooth — hodinky se odemknou přes toto spojení, obvykle během několika minut."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde jsou moje data v Garmin Connect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Otevřete aktivitu, přejděte na kartu Statistiky a sjeďte do sekce Connect IQ. Jsou tam tep, teplota sauny, kola, čas v teple a čas přestávek. Dlaždice na přehledu nastavuje Garmin — aplikace je nemůže změnit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Měří hodinky teplotu těla nebo vzduchu v sauně?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Hodinky neměří teplotu těla a vestavěné čidlo se nesmí číst jako teplota vzduchu v kabině 80–100 °C — měří samotné hodinky, ohřáté kůží a vzduchem kolem pouzdra. V Heat Dip teplotu sauny zadáváte sami, nebo použijete spárované čidlo Garmin Tempe. Teplota zápěstí, pokud se zobrazí, je popsaná jako teplota zápěstí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A co kalorie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kalorie odhadují hodinky z tepu, Heat Dip je nepočítá."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funguje to bez telefonu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Záznam běží na hodinkách, telefon může zůstat v tašce. Aktivita se synchronizuje s Garmin Connect, až se hodinky příště spojí s telefonem. Telefon potřebujete k instalaci a k platbě po zkušební době."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Které hodinky jsou podporované?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Více než 130 hodinek Garmin s Connect IQ 3.0 nebo novějším: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover a další. Velmi staré modely, například Forerunner 920XT, podporované nejsou. Zkontrolujte svůj model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak Heat Dip spolupracuje s Cold Dip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jsou to sesterské aplikace. Heat Dip zaznamenává teplo: saunu, ochlazení a odpočinek. Cold Dip zaznamenává pořádné ponoření, koupací káď nebo zimní plavání. Pro kontrastní terapii použijte obě — teplo tady, zimu v Cold Dip. Cold Dip už je v obchodě Connect IQ."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <a class="skip" href="#main">Přejít k obsahu</a>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="../cs/" aria-label="Heat Dip">
+        <img src="../assets/img/logo.webp" width="36" height="36" alt="" decoding="async">
+        Heat Dip
+      </a>
+      <nav class="nav">
+        <a href="#features">Funkce</a>
+        <a class="nav-pro" href="#price">Cena</a>
+        <a href="#watches">Hodinky</a>
+        <a href="#howto">Jak na to</a>
+        <a href="#guides">Průvodce</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+      <a class="header-cta" data-store-soon href="#notify">Již brzy</a><a class="header-cta" data-store hidden href="#" rel="noopener" target="_blank">Stáhnout aplikaci</a>
+      <details class="lang">
+        <summary aria-label="Jazyk: čeština"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13"><span>Čeština</span></summary>
+        <ul class="lang-panel"><li><a href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a></li><li><a href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a></li><li><a href="../de/" hreflang="de" lang="de"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a></li><li><a href="../cs/" hreflang="cs" lang="cs" aria-current="page"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a></li><li><a href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a></li><li><a href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a></li><li><a href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a></li><li><a href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a></li><li><a href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a></li><li><a href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a></li><li><a href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a></li><li><a href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a></li><li><a href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a></li><li><a href="../hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a></li><li><a href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a></li><li><a href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a></li></ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge" data-store-soon>Již brzy v obchodě Connect IQ</span>
+          <div class="hero-title"><h1>Heat Dip - Saunowanie<span class="hero-keyword"> – saunování na Garminu</span></h1></div>
+          <p class="tagline">Saunovací kola změřená pořádně — teplo, ochlazení a odpočinek, uložené jako aktivita sauny, ne jako trénink, který navyšuje tréninkovou zátěž.</p>
+          <div class="cta-row">
+            <a class="btn btn-xl" data-store-soon href="#notify"><span class="btn-main">Již brzy</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-xl" data-store hidden href="#" rel="noopener" target="_blank"><span class="btn-main">Stáhnout aplikaci</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-ghost" href="#price">14 dní zdarma, poté 2,99 $</a>
+          </div>
+          <p class="hero-proof"><a href="#sister">Sesterská aplikace k Cold Dip, aplikaci na otužování pro Garmin.</a></p>
+          <p class="search-note">Nebo v aplikaci Connect IQ v telefonu vyhledejte „Heat Dip“ — jakmile bude v obchodě.</p>
+          <p class="byline">Doporučuje Łukasz Pszenny z Bydhoště v Polsku.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie na Garmin Venu 2 Plus: úvodní obrazovka s 14denní zkušební dobou" fetchpriority="high" decoding="async">
+            <figcaption>Připraveno ke startu</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: časovač a tep během kola v sauně" loading="lazy" decoding="async">
+            <figcaption>V sauně</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: shrnutí seance před uložením do Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Shrnutí seance</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap"><p class="search-note">Natočeno v simulátoru Garmin (Venu 2 Plus). Snímky ukazují anglické rozhraní; aplikace automaticky následuje jazyk hodinek.</p></div>
+    </section>
+
+    <section id="sister" class="sister-band" aria-label="Cold Dip">
+      <div class="wrap">
+        <a class="sister-link" href="https://lukaszpszenny.github.io/ColdDip/cs/" rel="noopener" target="_blank">
+          <figure class="sister-mark">
+            <img src="../assets/img/colddip-logo.webp" width="64" height="64" alt="Cold Dip" decoding="async">
+          </figure>
+          <div>
+            <p class="sister-kicker">Kontrastní terapie</p>
+            <p class="sister-line">Teplo v Heat Dip, zima v Cold Dip — sauna a ponoření do ledové vody, pořádně zaznamenané na Garminu.</p>
+            <span class="btn btn-ghost">Podívejte se na Cold Dip</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2 class="sec-title">Co umí</h2>
+        <p class="sec-lead">Postavená pro návštěvu sauny, ne pro posilovnu. Všechny funkce jsou v ceně — neexistuje samostatná verze Pro.</p>
+        <div class="features">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14"/><path d="M5 12h14"/><path d="M5 17h14"/><circle cx="9" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="15" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Sauna, ochlazení a odpočinek</h3>
+            <p>Časovač každé fáze, počítadlo kol, čas v teple a čas celé návštěvy. Fázi změníte tlačítkem LAP nebo zpět. Velké číslice, čitelné i v horké kabině.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg></div>
+            <h3>Tep naživo</h3>
+            <p>Tep na hodinkách, plus průměry a maxima za seanci i za poslední kolo. Volitelné tepové zóny a upozornění z vašeho profilu Garmin.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5V6.2a2.2 2.2 0 1 1 4 0V13.5a3.5 3.5 0 1 1-4 0z"/><circle cx="12" cy="16.5" r="1.3" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Teplota sauny</h3>
+            <p>Zadáte teplotu kabiny v °C nebo °F — aplikace si ji zapamatuje. Můžete použít čidlo Garmin Tempe. Čidlo v samotných hodinkách se ukazuje jen jako teplota zápěstí, nikdy jako „90 °C vzduchu v sauně“.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+            <h3>Uloženo v Garmin Connect</h3>
+            <p>Seance se uloží jako aktivita sauny (Meditace, se záložním typem Trénink), s okruhy pro každou fázi a hlavními údaji v sekci Connect IQ — ne jako kardio, které navyšuje tréninkovou zátěž.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9.5C7.4 20.4 4 17 4 12V6l8-3z"/></svg></div>
+            <h3>Nástroje pro bezpečnost</h3>
+            <p>Upozornění na horko při prvním spuštění, limit času v teple, který si nastavíte sami (je to časovač, ne lékařská rada), připomínky k pití a režim, ve kterém hodinky zůstanou mimo kabinu, zatímco časovač běží dál.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Historie a kontrast</h3>
+            <p>Historie seancí, týdenní cíle a rekordy. Kontrastní protokol — sauna, potom ochlazení nebo sprcha, potom odpočinek — a odkaz na Cold Dip, když chcete pořádné ponoření do ledové vody.</p>
+          </article>
+        </div>
+        <div class="compat">
+          <h3>17 jazyků</h3>
+          <p>Čeština, angličtina, polština, němčina, slovenština, finština, norština, švédština, španělština, ruština, ukrajinština, dánština, francouzština, nizozemština, maďarština, italština a litevština. Aplikace automaticky následuje jazyk hodinek.</p>
+          <div class="pill-row">
+<a class="pill" href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a>
+<a class="pill" href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a>
+<a class="pill" href="../de/" hreflang="de" lang="de"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a>
+<a class="pill" href="../cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a>
+<a class="pill" href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a>
+<a class="pill" href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a>
+<a class="pill" href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a>
+<a class="pill" href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a>
+<a class="pill" href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a>
+<a class="pill" href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a>
+<a class="pill" href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a>
+<a class="pill" href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a>
+<a class="pill" href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a>
+<a class="pill" href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a>
+<a class="pill" href="../hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a>
+<a class="pill" href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a>
+<a class="pill" href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a>
+          </div>
+        </div>
+        <div class="compat">
+          <h3 data-compat-title data-compat-live="Funguje na více než 130 hodinkách Garmin">Funguje na více než 130 hodinkách Garmin</h3>
+          <p>Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover a další. Nejsou podporovány velmi staré hodinky, například Forerunner 920XT (Connect IQ 1.x).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howto" class="howto" data-mfold="Zobrazit všechny kroky">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Jak na to</h2>
+        <p class="sec-lead">Pár věcí, na které se lidé po instalaci často ptají.</p>
+        <div class="howto-video">
+          <div class="howto-steps">
+            <h3>Na hodinkách</h3>
+            <ol>
+            <li>Otevřete Heat Dip. Poprvé si přečtěte upozornění na horko a stiskněte START, pokud mu rozumíte.</li>
+            <li>Podle potřeby nastavte teplotu sauny a stiskněte START, abyste začali návštěvu.</li>
+            <li><b>Sauna</b>: v teple běží časovač a tep. Stiskněte LAP, když vyjdete ochladit se.</li>
+            <li><b>Ochlazení</b>: sprcha, sníh, krátké ponoření nebo jen chladnější vzduch — vybíráte vy. Stiskněte LAP pro odpočinek, nebo se vraťte do sauny na další kolo.</li>
+            <li><b>Odpočinek</b> a potom další kolo. Aplikace počítá kola i čas v teple.</li>
+            <li>Hodinky můžete nechat těsně za dveřmi kabiny: časovač běží dál a tep se vrátí, až si je znovu nasadíte.</li>
+            <li><b>Ukončit</b> a <b>Uložit</b>. Aktivita se objeví v Garmin Connect jako saunovací seance.</li>
+            <li>Z úvodní obrazovky otevřete nabídku: teplota, pití, upozornění na čas v teple, tepové zóny a historie.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary><h3>Jak aplikaci nainstaluji?</h3></summary>
+            <p class="answer">Až bude Heat Dip v obchodě Connect IQ, nainstalujte ji z aplikace Connect IQ v telefonu — ne z Google Play ani z App Store. Na hodinkách najdete Heat Dip v seznamu aktivit / aplikací. Do té doby zanechte e-mail ve formuláři níže a dostanete jednu zprávu, až bude k dispozici.</p>
+          </details>
+          <details>
+            <summary><h3>Jak funguje 14denní zkouška a platba 2,99 $?</h3></summary>
+            <p class="answer">Všechny funkce jsou v ceně. Plnou aplikaci můžete 14 dní používat zdarma. Poté jednorázových 2,99 $ (plus DPH, pokud se uplatňuje) nechá vše odemčené. Není žádné předplatné ani samostatná verze Pro. Platba probíhá přes KiezelPay v telefonu — kartou nebo PayPalem, na <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Jak funguje odemykací kód KiezelPay?</h3></summary>
+            <p class="answer">Když chcete aplikaci po zkušební době ponechat, hodinky ukážou 6místný kód. Zadejte ho na <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> a zaplaťte jednou kartou nebo PayPalem. Mějte telefon poblíž, s Garmin Connect a zapnutým Bluetooth — hodinky se odemknou přes toto spojení, obvykle během několika minut.</p>
+          </details>
+          <details>
+            <summary><h3>Kde jsou moje data v Garmin Connect?</h3></summary>
+            <p class="answer">Otevřete aktivitu, přejděte na kartu Statistiky a sjeďte do sekce Connect IQ. Jsou tam tep, teplota sauny, kola, čas v teple a čas přestávek. Dlaždice na přehledu nastavuje Garmin — aplikace je nemůže změnit.</p>
+          </details>
+          <details>
+            <summary><h3>Měří hodinky teplotu těla nebo vzduchu v sauně?</h3></summary>
+            <p class="answer">Ne. Hodinky neměří teplotu těla a vestavěné čidlo se nesmí číst jako teplota vzduchu v kabině 80–100 °C — měří samotné hodinky, ohřáté kůží a vzduchem kolem pouzdra. V Heat Dip teplotu sauny zadáváte sami, nebo použijete spárované čidlo Garmin Tempe. Teplota zápěstí, pokud se zobrazí, je popsaná jako teplota zápěstí.</p>
+          </details>
+          <details>
+            <summary><h3>Mohu nosit Garmin v sauně?</h3></summary>
+            <p class="answer">Vzduch v sauně je často teplejší než rozsah, který Garmin pro hodinky uvádí. Mnoho lidí nechává hodinky těsně za dveřmi — Heat Dip na to má režim a časovač běží dál. Pokud je nosíte v kabině, činíte tak na vlastní riziko. Viz průvodce: <a href="../cs/pruvodce/lze-nosit-garmin-v-saune.html">Lze nosit Garmin v sauně?</a>.</p>
+          </details>
+          <details>
+            <summary><h3>A co kalorie?</h3></summary>
+            <p class="answer">Kalorie odhadují hodinky z tepu, Heat Dip je nepočítá.</p>
+          </details>
+          <details>
+            <summary><h3>Funguje to bez telefonu?</h3></summary>
+            <p class="answer">Ano. Záznam běží na hodinkách, telefon může zůstat v tašce. Aktivita se synchronizuje s Garmin Connect, až se hodinky příště spojí s telefonem. Telefon potřebujete k instalaci a k platbě po zkušební době.</p>
+          </details>
+          <details>
+            <summary><h3>Které hodinky jsou podporované?</h3></summary>
+            <p class="answer">Více než 130 hodinek Garmin s Connect IQ 3.0 nebo novějším: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover a další. Velmi staré modely, například Forerunner 920XT, podporované nejsou. Zkontrolujte svůj model.</p>
+          </details>
+          <details>
+            <summary><h3>Jak Heat Dip spolupracuje s Cold Dip?</h3></summary>
+            <p class="answer">Jsou to sesterské aplikace. Heat Dip zaznamenává teplo: saunu, ochlazení a odpočinek. Cold Dip zaznamenává pořádné ponoření, koupací káď nebo zimní plavání. Pro kontrastní terapii použijte obě — teplo tady, zimu v Cold Dip. Cold Dip už je v obchodě Connect IQ.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="watches"
+      data-i18n-supported="Podporováno"
+      data-i18n-copy="Kopírovat"
+      data-i18n-copied="Zkopírováno"
+      data-i18n-gmail="Napsat přes Gmail"
+      data-i18n-more="Ještě {n} shod — dopište něco, abyste seznam zúžili."
+      data-i18n-not-found="Tento model není na seznamu podporovaných."
+      data-i18n-not-found-body="Heat Dip běží jen na hodinkách Garmin s Connect IQ 3.0 nebo novějším."
+      data-i18n-legacy="Jde o starší hodinky s Connect IQ 1.x nebo 2.x, takže na nich Heat Dip nespustíte. Chybí potřebné funkce a není dost paměti."
+      data-i18n-ask="Zeptat se, zda lze model doplnit"
+      data-i18n-ask-subject="Heat Dip – jsou tyto hodinky podporované?"
+      data-i18n-empty="Začněte psát název modelu a zjistíte, zda je podporovaný.">
+      <div class="wrap">
+        <h2 class="sec-title">Poběží to na vašich hodinkách?</h2>
+        <p class="sec-lead">Vyhledejte svůj model. Seznam odpovídá 133 hodinkám, které podporuje i Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Model hodinek</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="např. Venu 2 Plus nebo Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Velmi staré hodinky s Connect IQ 1.x, například Forerunner 920XT, podporovat nelze.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Na hodinkách</h2>
+        <p class="sec-lead">Od úvodní obrazovky po shrnutí, natočeno na Venu 2 Plus v simulátoru Garmin.</p>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie na Garmin Venu 2 Plus: úvodní obrazovka s 14denní zkušební dobou" loading="lazy" decoding="async">
+            <figcaption>Připraveno ke startu</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: časovač a tep během kola v sauně" loading="lazy" decoding="async">
+            <figcaption>V sauně</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/cooling.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: fáze ochlazení, časovač a připomínka k pití" loading="lazy" decoding="async">
+            <figcaption>Ochlazení</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/temp.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: zadání teploty sauny" loading="lazy" decoding="async">
+            <figcaption>Teplota sauny</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: shrnutí seance před uložením do Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Shrnutí seance</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/endmenu.webp" width="720" height="900" alt="Heat Dip na Garmin Venu 2 Plus: nabídka na konci seance, uložení do Garmin Connect" loading="lazy" decoding="async">
+            <figcaption>Uložení seance</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Další bezpečnostní tipy">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Buďte v bezpečí</h2>
+          <p class="sec-lead">Horko je vážná věc. Jde o obecná připomenutí, ne o lékařskou radu. Sami rozhodujete, kdy vejít a kdy vyjít.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Teplotní limity hodinek</h3>
+              <p>Hodinky Garmin jsou obvykle určeny zhruba na 45–60 °C, podle modelu. Vzduch v sauně má často 80–100 °C nebo víc. Horko může hodinky poškodit. Zvažte, že je necháte těsně před kabinou — Heat Dip umí nechat časovač běžet. Pokud je nosíte, činíte tak na vlastní riziko. Podívejte se do návodu ke svému modelu.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nepřehánějte čas</h3>
+              <p>Vyjděte, jakmile cítíte, že je čas — závrať, nevolnost, silný tep, zmatenost nebo prostě pocit, že stačí. Heat Dip vám může připomenout limit času v teple, který si sami nastavíte. Je to časovač, ne verdikt, že daný čas je bezpečný. Aplikace nikdy neříká, že je bezpečné zůstat.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Pijte vodu</h3>
+              <p>V sauně ztrácíte tekutiny. Mějte vodu na přestávky. Aplikace může připomenout, abyste se napili — o přestávkách nebo po seanci. Nenahrazuje to zdravý rozum a není to lékařská rada.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Není to zdravotnický prostředek</h3>
+              <p>Heat Dip je záznamová aplikace, ne zdravotnický prostředek, a neposkytuje lékařské rady. Neřekne vám, zda je pro vás sauna bezpečná. Máte-li zdravotní potíže, jste těhotná, nebo si nejste jisti, nejdřív se poraďte s odborníkem.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nezůstávejte sami, když na tom záleží</h3>
+              <p>Horká sauna a zvlášť kontrast s velmi studenou vodou je bezpečnější, když někdo může pomoci, kdyby se něco přihodilo.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ochlazujte se v klidu</h3>
+              <p>Po teple se ochlaďte tak, jak vám vyhovuje — sprcha, chladnější vzduch, nebo, pokud už víte, co děláte, krátké studené ponoření. Než spojíte saunu s ledem, přečtěte si průvodce o sauně a otužování.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Vaše rozhodnutí, vaše riziko</h3>
+              <p>Při prvním spuštění aplikace uvidíte upozornění na horko a limity hodinek. Používání aplikace a nošení hodinek v sauně je na vlastní riziko.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="pro-band" data-mfold="Zobrazit všechny kroky">
+      <div class="wrap">
+        <div class="face-copy">
+          <span class="badge" data-store-soon>Již brzy v obchodě Connect IQ</span>
+          <h2 class="sec-title">Všechny funkce v ceně</h2>
+          <p class="local-name">14 dní zdarma, poté jednorázová platba</p>
+          <p class="sec-lead">Není rozdělení na bezplatnou a Pro verzi. Dostanete celou aplikaci: kola, tep, teplotu, historii, nástroje pro bezpečnost, kontrastní protokol a vše ostatní na této stránce.</p>
+          <p class="face-price">2,99 $ <small>jednorázově, plus DPH tam, kde se uplatňuje · 14 dní zdarma</small></p>
+          <p class="cta-row">
+            <a class="btn btn-pro" href="#notify">14 dní zdarma, potom jednou 2,99 $</a>
+            <a class="btn" data-store hidden href="#">Stáhnout v Connect IQ</a>
+            <a class="btn btn-ghost" data-unlock hidden href="#">Odemknout v telefonu</a>
+          </p>
+          <p class="price-note">Platby probíhají přes KiezelPay. Po zkušební době hodinky ukážou 6místný kód. Zadejte ho na <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> v telefonu a jednou zaplaťte kartou nebo PayPalem. Mějte telefon poblíž, s Garmin Connect a zapnutým Bluetooth: aplikace se odemkne přes toto spojení, obvykle během několika minut.</p>
+          <h3>V ceně, pro všechny</h3>
+          <ul class="included-list">
+              <li>Časovače sauny, ochlazení a odpočinku a počítadlo kol</li>
+              <li>Tep naživo, průměry, maxima a volitelná upozornění na zóny</li>
+              <li>Teplota sauny — zadaná nebo z čidla Tempe</li>
+              <li>Limit času v teple, který si nastavíte sami, a připomínky k pití</li>
+              <li>Režim „hodinky mimo kabinu“</li>
+              <li>Uložení seance do Garmin Connect jako aktivity sauny</li>
+              <li>Historie, týdenní cíle a rekordy</li>
+              <li>Kontrastní protokol s odkazem na Cold Dip při ponoření</li>
+              <li>17 jazyků a více než 130 hodinek Garmin</li>
+              <li>Bez předplatného</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" data-mfold="Starší verze">
+      <div class="wrap">
+        <h2 class="sec-title">Co je nového</h2>
+        <p class="sec-lead">První veřejná verze je na cestě do obchodu Connect IQ.</p>
+        <article class="card">
+          <h3>Verze 1.0 — již brzy</h3>
+          <p>První vydání bude obsahovat úplný časovač seance, tep, teplotu sauny, historii, nástroje pro bezpečnost, kontrastní protokol a 14denní zkoušku, poté jednorázové odemčení za 2,99 $. Tato stránka začne vypisovat změny, jakmile bude aplikace v obchodě.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="guides">
+      <div class="wrap">
+        <h2 class="sec-title">Průvodce saunováním</h2>
+        <p class="sec-lead">Krátké, praktické poznámky — obecné tipy, ne lékařská rada.</p>
+        <div class="features">
+          <article class="card"><h3><a href="../cs/pruvodce/lze-nosit-garmin-v-saune.html">Lze nosit Garmin v sauně?</a></h3><p>Co obvykle znamenají teplotní limity a jak může Heat Dip běžet, když hodinky zůstanou mimo kabinu.</p></article>
+          <article class="card"><h3><a href="../cs/pruvodce/kola-a-pauzy-v-saune.html">Kola a pauzy v sauně</a></h3><p>Jak obvykle vypadá návštěva: teplo, ochlazení a odpočinek — a jak pomáhají časovače v aplikaci, aniž by říkaly, co je „bezpečné“.</p></article>
+          <article class="card"><h3><a href="../cs/pruvodce/sauna-a-otuzovani.html">Sauna a otužování</a></h3><p>Kontrastní terapie ve dvou sesterských aplikacích: Heat Dip na teplo, Cold Dip na pořádné ponoření.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="notify" class="request notify">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Dejte vědět, až bude v obchodě</h2>
+          <p class="sec-lead">Heat Dip ještě není v obchodě Connect IQ. Zanechte e-mail a napíšu jednou, až bude k dispozici — nebo až bude verze pro jiné hodinky.</p>
+          <form class="cd-form notify-form" data-cd-form="notify" novalidate
+            data-msg-ok="Díky! Napíšu, až to bude připravené."
+            data-msg-err="Odeslání se nepovedlo. Zkuste to znovu, nebo napište na lukasz.pszenny@gmail.com."
+            data-msg-email="Zadejte platnou e-mailovou adresu."
+            data-msg-pick="Vyberte možnost."
+            data-msg-sending="Odesílám…">
+            <fieldset class="nf-platforms">
+              <legend>O čem mám napsat?</legend>
+              <label class="nf-chip"><input type="radio" name="platform" value="garmin" data-label="Garmin" checked><span>Garmin — až bude Heat Dip v Connect IQ</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="apple" data-label="Apple Watch"><span>Apple Watch</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="wearos" data-label="Wear OS"><span>Wear OS</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="inny" data-label="Other"><span>Jiné hodinky</span></label>
+            </fieldset>
+            <div class="nf-fields">
+              <label class="nf-field"><span>E-mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+              <label class="nf-field"><span>Model hodinek (volitelně)</span><input type="text" name="model" maxlength="120" autocomplete="off"></label>
+            </div>
+            <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn nf-submit">Chci vědět</button>
+            <p class="nf-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="search-note nf-privacy">Adresu si nechávám jen proto, abych poslal tuto jednu zprávu. Žádný newsletter. Napište a smažu ji. Raději obyčejný e-mail? <a class="nf-mail" href="mailto:lukasz.pszenny@gmail.com?subject=Heat%20Dip%20%E2%80%93%20notify%20me">lukasz.pszenny@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clubs" class="clubs">
+      <div class="wrap">
+        <div class="clubs-box">
+          <div class="clubs-copy">
+            <h2 class="sec-title">Pro saunové kluby</h2>
+            <p class="sec-lead">Vedete saunu, lázně nebo klub? Klidně se o Heat Dip podělte s návštěvníky. Text a grafiky níže jsou připravené ke zveřejnění, až bude aplikace v obchodě.</p>
+            <label class="share-label" for="club-text">Text ke zkopírování</label>
+            <textarea id="club-text" class="share-text" rows="6" readonly>🧖 Saunování na hodinkách Garmin? Heat Dip - Saunowanie měří kola tepla, ochlazení a odpočinku, sleduje tep a teplotu sauny a ukládá návštěvu do Garmin Connect jako aktivitu sauny. 14 dní zdarma, poté jednorázově 2,99 $. Sesterská aplikace Cold Dip — na otužování po sauně. 👉 https://lukaszpszenny.github.io/HeatDip/</textarea>
+            <p class="cta-row clubs-actions">
+              <button type="button" class="btn" data-copy-target="club-text">Kopírovat text</button>
+              <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – sauna club&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">Napište mi o svém klubu</a>
+            </p>
+          </div>
+          <div class="clubs-media">
+            <a class="share-dl" href="../assets/img/share/og-cs.jpg" download="heatdip-cs-1200x630.jpg">
+              <img src="../assets/img/share/og-cs.jpg" width="1200" height="630" alt="Heat Dip - Saunowanie – saunovací aplikace pro Garmin" loading="lazy" decoding="async">
+              <span>⬇ Stáhnout grafiku 1200×630 (příspěvek s odkazem)</span>
+            </a>
+            <a class="share-dl share-dl-post" href="../assets/img/share/heatdip-post-cs.jpg" download="heatdip-post-cs.jpg">
+              <img src="../assets/img/share/heatdip-post-cs.jpg" width="720" height="900" alt="Heat Dip - Saunowanie – saunovací aplikace pro Garmin" loading="lazy" decoding="async">
+              <span>⬇ Stáhnout grafiku 4:5 (příspěvek ve feedu)</span>
+            </a>
+          </div>
+        </div>
+        <div class="clubs-offers">
+          <article class="card clubs-offer">
+            <h3>Do šatny nebo na nástěnku</h3>
+            <p>Použijte grafiky ke sdílení, nebo napište, pokud chcete plakát s QR kódem, až bude aplikace veřejná.</p>
+          </article>
+        </div>
+        <form class="cd-form club-form" data-cd-form="klub" novalidate
+          data-msg-ok="Díky! Odpovím na uvedenou adresu."
+          data-msg-err="Odeslání se nepovedlo. Zkuste to znovu, nebo napište na lukasz.pszenny@gmail.com."
+          data-msg-email="Zadejte platnou e-mailovou adresu."
+          data-msg-pick=""
+          data-msg-sending="Odesílám…">
+          <h3>Napište mi o svém klubu</h3>
+          <input type="hidden" name="platform" value="klub">
+          <div class="nf-fields">
+            <label class="nf-field"><span>E-mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+            <label class="nf-field"><span>Název klubu nebo sauny</span><input type="text" name="model" maxlength="120" autocomplete="organization"></label>
+          </div>
+          <label class="nf-field nf-field-wide"><span>Zpráva</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+          <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn nf-submit">Odeslat</button>
+          <p class="nf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="request" id="contact"
+      data-i18n-copy="Kopírovat"
+      data-i18n-copied="Zkopírováno"
+      data-i18n-gmail="Napsat přes Gmail">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Chcete Heat Dip na jiných hodinkách?</h2>
+          <p class="sec-lead">Máte nápad, otázku, nebo hodinky, které nejsou Garmin? Napište a řekněte, jaké hodinky používáte.</p>
+          <div class="interest-row">
+            <a class="btn" href="#notify" data-notify-platform="apple">Chci to na Apple Watch</a>
+            <a class="btn btn-ghost" href="#notify" data-notify-platform="inny">Používám jiné hodinky</a>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – another watch or an idea&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">Napsat Łukaszovi</a>
+            <a class="btn btn-ghost" data-store hidden href="#" rel="noopener" target="_blank">Napsat recenzi</a>
+          </div>
+          <p class="search-note">Až bude Heat Dip v Connect IQ, recenze hodně pomůže — děkuji!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>© 2026 Łukasz Pszenny, Bydhošť, Polsko</p>
+        <address><a href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip">lukasz.pszenny@gmail.com</a></address>
+      </div>
+      <p class="footer-guides">Průvodce saunováním: <a href="../cs/pruvodce/lze-nosit-garmin-v-saune.html">Lze nosit Garmin v sauně?</a> · <a href="../cs/pruvodce/kola-a-pauzy-v-saune.html">Kola a pauzy v sauně</a> · <a href="../cs/pruvodce/sauna-a-otuzovani.html">Sauna a otužování</a> · <a href="../cs/sauna-aplikace-garmin/">Saunovací aplikace pro Garmin</a> · <a href="../cs/soukromi.html">Soukromí</a> · <a href="https://lukaszpszenny.github.io/ColdDip/" rel="noopener" target="_blank">Cold Dip — otužování a zimní plavání</a></p>
+      <p class="privacy" data-counter-text="Tento web počítá návštěvy anonymně přes GoatCounter, bez cookies a bez osobních údajů — v prohlížeči se uloží jen jazyková volba, pokud ji změníte.">Heat Dip neshromažďuje osobní údaje na žádném vlastním serveru. Seance zůstávají na hodinkách a po synchronizaci v Garmin Connect. Platby po zkušební době zajišťuje KiezelPay. <span data-privacy-site>Tento web nepoužívá sledovací nástroje ani analytické cookies — v prohlížeči se uloží jen jazyková volba, pokud ji změníte.</span></p>
+    </div>
+  </footer>
+  <script src="../assets/js/config.js?v=20261130a"></script>
+  <script src="../assets/js/devices.js?v=20261124p"></script>
+  <script src="../assets/js/app.js?v=20261130a"></script>
+  <script src="../assets/js/lang.js?v=20261130a"></script>
+  <script src="../assets/js/extras.js?v=20261130a"></script>
+</body>
+</html>

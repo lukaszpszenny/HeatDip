@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra</title>
+  <meta name="description" content="A Heat Dip - Saunowanie Garmin-óraalkalmazás szaunázáshoz: hő-, hűtő- és pihenőkörök, pulzus, szaunahőmérséklet, ivási emlékeztetők és mentés a Garmin Connectbe. 14 nap ingyen, utána egyszeri 2,99 $ fizetés. Több mint 130 Garmin órán működik.">
+  <meta name="author" content="Łukasz Pszenny">
+  <meta name="theme-color" content="#140a07">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heat Dip - Saunowanie">
+  <meta property="og:title" content="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra">
+  <meta property="og:description" content="A Heat Dip - Saunowanie Garmin-óraalkalmazás szaunázáshoz: hő-, hűtő- és pihenőkörök, pulzus, szaunahőmérséklet, ivási emlékeztetők és mentés a Garmin Connectbe. 14 nap ingyen, utána egyszeri 2,99 $ fizetés. Több mint 130 Garmin órán működik.">
+  <meta property="og:url" content="https://lukaszpszenny.github.io/HeatDip/hu/">
+  <meta property="og:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-hu.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="lt_LT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra">
+  <meta name="twitter:description" content="A Heat Dip - Saunowanie Garmin-óraalkalmazás szaunázáshoz: hő-, hűtő- és pihenőkörök, pulzus, szaunahőmérséklet, ivási emlékeztetők és mentés a Garmin Connectbe. 14 nap ingyen, utána egyszeri 2,99 $ fizetés. Több mint 130 Garmin órán működik.">
+  <meta name="twitter:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-hu.jpg">
+  <meta name="twitter:image:alt" content="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra">
+  <link rel="canonical" href="https://lukaszpszenny.github.io/HeatDip/hu/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://lukaszpszenny.github.io/HeatDip/sitemap.xml">
+  <link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Heat Dip - Saunowanie">
+  <link rel="alternate" hreflang="en" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="alternate" hreflang="pl" href="https://lukaszpszenny.github.io/HeatDip/pl/">
+  <link rel="alternate" hreflang="de" href="https://lukaszpszenny.github.io/HeatDip/de/">
+  <link rel="alternate" hreflang="cs" href="https://lukaszpszenny.github.io/HeatDip/cs/">
+  <link rel="alternate" hreflang="sk" href="https://lukaszpszenny.github.io/HeatDip/sk/">
+  <link rel="alternate" hreflang="fi" href="https://lukaszpszenny.github.io/HeatDip/fi/">
+  <link rel="alternate" hreflang="nb" href="https://lukaszpszenny.github.io/HeatDip/nb/">
+  <link rel="alternate" hreflang="sv" href="https://lukaszpszenny.github.io/HeatDip/sv/">
+  <link rel="alternate" hreflang="es" href="https://lukaszpszenny.github.io/HeatDip/es/">
+  <link rel="alternate" hreflang="ru" href="https://lukaszpszenny.github.io/HeatDip/ru/">
+  <link rel="alternate" hreflang="uk" href="https://lukaszpszenny.github.io/HeatDip/uk/">
+  <link rel="alternate" hreflang="da" href="https://lukaszpszenny.github.io/HeatDip/da/">
+  <link rel="alternate" hreflang="fr" href="https://lukaszpszenny.github.io/HeatDip/fr/">
+  <link rel="alternate" hreflang="nl" href="https://lukaszpszenny.github.io/HeatDip/nl/">
+  <link rel="alternate" hreflang="hu" href="https://lukaszpszenny.github.io/HeatDip/hu/">
+  <link rel="alternate" hreflang="it" href="https://lukaszpszenny.github.io/HeatDip/it/">
+  <link rel="alternate" hreflang="lt" href="https://lukaszpszenny.github.io/HeatDip/lt/">
+  <link rel="alternate" hreflang="x-default" href="https://lukaszpszenny.github.io/HeatDip/">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261130a">
+  <script>
+  (function () {
+    var LANGS = ["en", "pl", "de", "cs", "sk", "fi", "nb", "sv", "es", "ru", "uk", "da", "fr", "nl", "hu", "it", "lt"];
+    var parts = location.pathname.split("/").filter(Boolean);
+    if (parts.length && parts[parts.length - 1] === "index.html") parts.pop();
+    // drop language folder
+    if (parts.length && LANGS.indexOf(parts[parts.length - 1]) !== -1) parts.pop();
+    // drop trailing known leaf folders for this page? keep host+repo root only
+    var rootUrl = location.origin + "/" + (parts.length ? parts.join("/") + "/" : "");
+    // For GitHub project pages the last remaining part is the repo name; that's correct.
+    function abs(lang, rel) {
+      var base = (!lang || lang === "en" || lang === "x-default") ? rootUrl : rootUrl + lang + "/";
+      return base + (rel || "");
+    }
+    // Static hreflang already has full URLs; leave them when opened as a file.
+    if (location.protocol === "file:") return;
+  })();
+  </script>
+    <link rel="preload" as="image" type="image/webp" href="../assets/img/gallery/en/venu/start.webp" fetchpriority="high">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Heat Dip - Saunowanie",
+  "alternateName": [
+    "Heat Dip",
+    "Szauna",
+    "Sauna"
+  ],
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Garmin Connect IQ",
+  "offers": {
+    "@type": "Offer",
+    "price": "2.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/PreOrder",
+    "description": "egyszer, plusz áfa, ahol felszámítják · 14 nap ingyen"
+  },
+  "url": "https://lukaszpszenny.github.io/HeatDip/hu/",
+  "isAccessibleForFree": false,
+  "description": "A Heat Dip - Saunowanie Garmin-óraalkalmazás szaunázáshoz: hő-, hűtő- és pihenőkörök, pulzus, szaunahőmérséklet, ivási emlékeztetők és mentés a Garmin Connectbe. 14 nap ingyen, utána egyszeri 2,99 $ fizetés. Több mint 130 Garmin órán működik.",
+  "author": {
+    "@type": "Person",
+    "name": "Łukasz Pszenny",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bydgoszcz",
+      "addressCountry": "PL"
+    }
+  },
+  "inLanguage": [
+    "en",
+    "pl",
+    "de",
+    "cs",
+    "sk",
+    "fi",
+    "nb",
+    "sv",
+    "es",
+    "ru",
+    "uk",
+    "da",
+    "fr",
+    "nl",
+    "hu",
+    "it",
+    "lt"
+  ],
+  "featureList": [
+    "Szauna, hűtés és pihenés",
+    "Élő pulzus",
+    "Szaunahőmérséklet",
+    "A Garmin Connectbe mentődik",
+    "Biztonsági eszközök",
+    "Előzmények és kontraszt"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hogyan telepítem az alkalmazást?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ha a Heat Dip bent lesz a Connect IQ Store-ban, a telefonod Connect IQ alkalmazásából telepítsd — ne a Google Playről és ne az Apple App Store-ból. Az órán a Heat Dipet a tevékenységek / alkalmazások listájában találod. Addig hagyd itt az e-mailed a lenti űrlapon, és egyszer írok, amikor elérhető lesz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hogyan működik a 14 napos próba és a 2,99 $ fizetés?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minden funkció benne van. A teljes alkalmazást 14 napig ingyen használhatod. Utána egy egyszeri 2,99 $ (plusz áfa, ahol felszámítják) nyitva tart mindent. Nincs előfizetés és nincs külön Pro verzió. A fizetés a telefonon, KiezelPayen keresztül történik — kártyával vagy PayPallal, a kzl.io/heat-dip címen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hogyan működik a KiezelPay feloldókódja?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ha a próba után meg akarod tartani az alkalmazást, az óra egy 6 jegyű kódot mutat. Írd be a kzl.io/heat-dip oldalon, és fizess egyszer kártyával vagy PayPallal. Tartsd a telefonod a közelben, a Garmin Connecttel és a Bluetooth-szal bekapcsolva: az óra ezen a kapcsolaton keresztül oldódik fel, általában néhány perc alatt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hol vannak az adataim a Garmin Connectben?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a Connect IQ szakaszig. Ott találod a pulzust, a szaunahőmérsékletet, a köröket, a hőben töltött időt és a szünetek idejét. Az áttekintő képernyő csempéit a Garmin szabja meg — az alkalmazás nem tudja őket megváltoztatni."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Méri az óra a testhőmérsékletet vagy a szauna levegőjét?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. Az óra nem méri a testhőmérsékletet, és a beépített szenzort nem szabad 80–100 °C-os szaunalevegőként olvasni: magát az órát méri, amelyet a bőr és a ház körüli levegő melegít. A Heat Dipben a szaunahőmérséklet egy általad megadott érték, vagy egy párosított Garmin Tempe szenzor leolvasása. A csuklőhőmérséklet, ha megjelenik, csuklőhőmérsékletként van jelölve."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "És a kalóriák?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A kalóriákat az óra becsüli a pulzusból; a Heat Dip nem számolja őket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Működik telefon nélkül?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen. A mentés az órán történik, így a telefon a szekrényben maradhat. A tevékenység akkor szinkronizálódik a Garmin Connecttel, amikor az óra legközelebb csatlakozik a telefonhoz. A telefonra a telepítéshez és a próba utáni fizetéshez van szükség."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mely órák támogatottak?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Több mint 130 Garmin óra Connect IQ 3.0-val vagy újabbal: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover és mások. Nagyon régi modellek, például a Forerunner 920XT, nem támogatottak. Ellenőrizd a saját modelled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hogyan illik össze a Heat Dip a Cold Dippel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Testvéralkalmazások. A Heat Dip a hőt rögzíti: szaunát, hűtést és pihenést. A Cold Dip egy igazi jeges fürdést, hideg medencét vagy téli merülést rögzít. A kontrasztterápiához mindkettőt használod — a hőt itt, a hideget a Cold Dipben. A Cold Dip már bent van a Connect IQ Store-ban."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <a class="skip" href="#main">Ugrás a tartalomra</a>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="../hu/" aria-label="Heat Dip">
+        <img src="../assets/img/logo.webp" width="36" height="36" alt="" decoding="async">
+        Heat Dip
+      </a>
+      <nav class="nav">
+        <a href="#features">Funkciók</a>
+        <a class="nav-pro" href="#price">Ár</a>
+        <a href="#watches">Órák</a>
+        <a href="#howto">Így használd</a>
+        <a href="#guides">Útmutatók</a>
+        <a href="#contact">Kapcsolat</a>
+      </nav>
+      <a class="header-cta" data-store-soon href="#notify">Hamarosan</a><a class="header-cta" data-store hidden href="#" rel="noopener" target="_blank">Az alkalmazás</a>
+      <details class="lang">
+        <summary aria-label="Nyelv: magyar"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13"><span>Magyar</span></summary>
+        <ul class="lang-panel"><li><a href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a></li><li><a href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a></li><li><a href="../de/" hreflang="de" lang="de"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a></li><li><a href="../cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a></li><li><a href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a></li><li><a href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a></li><li><a href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a></li><li><a href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a></li><li><a href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a></li><li><a href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a></li><li><a href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a></li><li><a href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a></li><li><a href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a></li><li><a href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a></li><li><a href="../hu/" hreflang="hu" lang="hu" aria-current="page"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a></li><li><a href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a></li><li><a href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a></li></ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge" data-store-soon>Hamarosan a Connect IQ Store-ban</span>
+          <div class="hero-title"><h1>Heat Dip - Saunowanie<span class="hero-keyword"> – szaunakörök Garminon</span></h1></div>
+          <p class="tagline">Szaunakörök, rendesen mérve — hő, hűtés és pihenés, szaunatevékenységként mentve, nem úgy, mint egy edzés, amely felfújja a terhelést.</p>
+          <div class="cta-row">
+            <a class="btn btn-xl" data-store-soon href="#notify"><span class="btn-main">Hamarosan</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-xl" data-store hidden href="#" rel="noopener" target="_blank"><span class="btn-main">Az alkalmazás</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
+            <a class="btn btn-ghost" href="#price">14 napos próba, utána 2,99 $</a>
+          </div>
+          <p class="hero-proof"><a href="#sister">A Cold Dip testvéralkalmazása, a Garmin jegesfürdő-alkalmazása.</a></p>
+          <p class="search-note">Vagy keresd a „Heat Dipet” a telefonod Connect IQ alkalmazásában — ha már bent van a boltban.</p>
+          <p class="byline">Ajánlja Łukasz Pszenny Bydgoszczból, Lengyelország.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie egy Garmin Venu 2 Plus órán: indítóképernyő és 14 napos próbaidőszak" fetchpriority="high" decoding="async">
+            <figcaption>Készen áll a kezdésre</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: időmérő és pulzus egy szaunakör alatt" loading="lazy" decoding="async">
+            <figcaption>A szaunában</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: az alkalom összefoglalója a Garmin Connectbe mentés előtt" loading="lazy" decoding="async">
+            <figcaption>Összefoglaló</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap"><p class="search-note">A Garmin-szimulátorban készült (Venu 2 Plus). A képernyőképek az angol felületet mutatják; az alkalmazás automatikusan az óra nyelvét követi.</p></div>
+    </section>
+
+    <section id="sister" class="sister-band" aria-label="Cold Dip">
+      <div class="wrap">
+        <a class="sister-link" href="https://lukaszpszenny.github.io/ColdDip/hu/" rel="noopener" target="_blank">
+          <figure class="sister-mark">
+            <img src="../assets/img/colddip-logo.webp" width="64" height="64" alt="Cold Dip" decoding="async">
+          </figure>
+          <div>
+            <p class="sister-kicker">Kontrasztterápia</p>
+            <p class="sister-line">A hő a Heat Dipben, a hideg a Cold Dipben — szauna és jeges fürdés, rendesen rögzítve Garminon.</p>
+            <span class="btn btn-ghost">Nézd a Cold Dipet</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2 class="sec-title">Mit csinál</h2>
+        <p class="sec-lead">Szaunalátogatásra készült, nem edzőtermi edzésre. Minden funkció benne van — nincs külön Pro verzió.</p>
+        <div class="features">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14"/><path d="M5 12h14"/><path d="M5 17h14"/><circle cx="9" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="15" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Szauna, hűtés és pihenés</h3>
+            <p>Időmérő minden szakaszhoz, körszámláló, idő a hőben és a teljes időtartam. A szakaszt a LAP vagy a Vissza gombbal váltod. Nagy számok, amelyek forróságban is olvashatók.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg></div>
+            <h3>Élő pulzus</h3>
+            <p>Pulzus az órán, plusz átlagok és csúcsok az alkalomról és az utolsó körről. Opcionális pulzuszónák és riasztások a Garmin-profilodból.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5V6.2a2.2 2.2 0 1 1 4 0V13.5a3.5 3.5 0 1 1-4 0z"/><circle cx="12" cy="16.5" r="1.3" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Szaunahőmérséklet</h3>
+            <p>Megadod a kályha és a kabin hőmérsékletét Celsius- vagy Fahrenheit-fokban — az alkalmazás megjegyzi. Használhatsz Garmin Tempe szenzort. Az óra saját szenzora csak csuklőhőmérsékletként jelenik meg, soha nem „90 °C-os szaunalevegőként”.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+            <h3>A Garmin Connectbe mentődik</h3>
+            <p>Az alkalom szaunatevékenységként mentődik (Meditáció, edzés tartalékként), szakaszonkénti körökkel és a fontos számokkal a Connect IQ szakaszban — nem kardióként, amely felfújja a terhelést.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9.5C7.4 20.4 4 17 4 12V6l8-3z"/></svg></div>
+            <h3>Biztonsági eszközök</h3>
+            <p>Hőfigyelmeztetés az első indításkor, egy általad beállított időkorlát a hőben (ez időmérő, nem orvosi tanács), ivási emlékeztetők, és egy mód, amelyben az óra közvetlenül az ajtón kívül marad, miközben az időmérő tovább ketyeg.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Előzmények és kontraszt</h3>
+            <p>Alkalomelőzmények, heti célok és rekordok. Kontrasztprotokoll — szauna, utána hűtés vagy zuhany, majd pihenés — és utalás a Cold Dipre, ha igazi jeges fürdést szeretnél.</p>
+          </article>
+        </div>
+        <div class="compat">
+          <h3>17 nyelv</h3>
+          <p>Magyar, angol, lengyel, német, cseh, szlovák, finn, norvég, svéd, spanyol, orosz, ukrán, dán, francia, holland, olasz és litván. Az alkalmazás automatikusan az óra nyelvét követi.</p>
+          <div class="pill-row">
+<a class="pill" href="../" hreflang="en" lang="en"><img class="lang-flag" src="../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a>
+<a class="pill" href="../pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a>
+<a class="pill" href="../de/" hreflang="de" lang="de"><img class="lang-flag" src="../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a>
+<a class="pill" href="../cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a>
+<a class="pill" href="../sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a>
+<a class="pill" href="../fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a>
+<a class="pill" href="../nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a>
+<a class="pill" href="../sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a>
+<a class="pill" href="../es/" hreflang="es" lang="es"><img class="lang-flag" src="../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a>
+<a class="pill" href="../ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a>
+<a class="pill" href="../uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a>
+<a class="pill" href="../da/" hreflang="da" lang="da"><img class="lang-flag" src="../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a>
+<a class="pill" href="../fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a>
+<a class="pill" href="../nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a>
+<a class="pill" href="../hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a>
+<a class="pill" href="../it/" hreflang="it" lang="it"><img class="lang-flag" src="../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a>
+<a class="pill" href="../lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a>
+          </div>
+        </div>
+        <div class="compat">
+          <h3 data-compat-title data-compat-live="Több mint 130 Garmin órán működik">Több mint 130 Garmin órán működik</h3>
+          <p>Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover és mások. Nagyon régi órák, például a Forerunner 920XT (Connect IQ 1.x), nem támogatottak.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howto" class="howto" data-mfold="Az összes lépés mutatása">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Így használd</h2>
+        <p class="sec-lead">Néhány dolog, amit telepítés után gyakran kérdeznek.</p>
+        <div class="howto-video">
+          <div class="howto-steps">
+            <h3>Az órán</h3>
+            <ol>
+            <li>Nyisd meg a Heat Dipet. Első alkalommal olvasd el a hőfigyelmeztetést, és nyomd meg a START gombot, ha érted.</li>
+            <li>Ha szeretnéd, állítsd be a szaunahőmérsékletet, majd nyomd meg a START gombot az alkalom indításához.</li>
+            <li><b>Szauna</b>: a hőben ketyeg az időmérő és a pulzus. Nyomd meg a LAP gombot, amikor kimész hűlni.</li>
+            <li><b>Hűtés</b>: zuhany, hó, rövid merülés vagy egyszerűen hűvösebb levegő — te választasz. Nyomd meg a LAP gombot a pihenéshez, vagy menj vissza a szaunába a következő körre.</li>
+            <li><b>Pihenés</b>, majd a következő kör. Az alkalmazás számolja a köröket és a hőben töltött időt.</li>
+            <li>Az órát közvetlenül az ajtón kívül hagyhatod: az időmérő tovább ketyeg, a pulzus pedig visszatér, amikor újra felveszed.</li>
+            <li><b>Befejezés</b> és <b>Mentés</b>. A tevékenység szaunaalkalomként kerül a Garmin Connectbe.</li>
+            <li>Az indítóképernyőről nyílik a menü: hőmérséklet, ivás, riasztások a hőben töltött időre, pulzuszónák és előzmények.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="faq">
+          <details>
+            <summary><h3>Hogyan telepítem az alkalmazást?</h3></summary>
+            <p class="answer">Ha a Heat Dip bent lesz a Connect IQ Store-ban, a telefonod Connect IQ alkalmazásából telepítsd — ne a Google Playről és ne az Apple App Store-ból. Az órán a Heat Dipet a tevékenységek / alkalmazások listájában találod. Addig hagyd itt az e-mailed a lenti űrlapon, és egyszer írok, amikor elérhető lesz.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan működik a 14 napos próba és a 2,99 $ fizetés?</h3></summary>
+            <p class="answer">Minden funkció benne van. A teljes alkalmazást 14 napig ingyen használhatod. Utána egy egyszeri 2,99 $ (plusz áfa, ahol felszámítják) nyitva tart mindent. Nincs előfizetés és nincs külön Pro verzió. A fizetés a telefonon, KiezelPayen keresztül történik — kártyával vagy PayPallal, a <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> címen.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan működik a KiezelPay feloldókódja?</h3></summary>
+            <p class="answer">Ha a próba után meg akarod tartani az alkalmazást, az óra egy 6 jegyű kódot mutat. Írd be a <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> oldalon, és fizess egyszer kártyával vagy PayPallal. Tartsd a telefonod a közelben, a Garmin Connecttel és a Bluetooth-szal bekapcsolva: az óra ezen a kapcsolaton keresztül oldódik fel, általában néhány perc alatt.</p>
+          </details>
+          <details>
+            <summary><h3>Hol vannak az adataim a Garmin Connectben?</h3></summary>
+            <p class="answer">Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a Connect IQ szakaszig. Ott találod a pulzust, a szaunahőmérsékletet, a köröket, a hőben töltött időt és a szünetek idejét. Az áttekintő képernyő csempéit a Garmin szabja meg — az alkalmazás nem tudja őket megváltoztatni.</p>
+          </details>
+          <details>
+            <summary><h3>Méri az óra a testhőmérsékletet vagy a szauna levegőjét?</h3></summary>
+            <p class="answer">Nem. Az óra nem méri a testhőmérsékletet, és a beépített szenzort nem szabad 80–100 °C-os szaunalevegőként olvasni: magát az órát méri, amelyet a bőr és a ház körüli levegő melegít. A Heat Dipben a szaunahőmérséklet egy általad megadott érték, vagy egy párosított Garmin Tempe szenzor leolvasása. A csuklőhőmérséklet, ha megjelenik, csuklőhőmérsékletként van jelölve.</p>
+          </details>
+          <details>
+            <summary><h3>Viselhetek Garmint a szaunában?</h3></summary>
+            <p class="answer">A szauna levegője gyakran melegebb, mint az a hőmérséklettartomány, amelyet a Garmin az órához megad. Sokan közvetlenül az ajtón kívül hagyják az órát — a Heat Dipnek van módja erre, és az időmérő tovább ketyeg. Ha a kabinban viseled, azt saját felelősségedre teszed. Lásd az útmutatót: <a href="../hu/utmutatok/lehet-e-garmint-viselni-a-szaunaban.html">Viselhető a Garmin a szaunában?</a>.</p>
+          </details>
+          <details>
+            <summary><h3>És a kalóriák?</h3></summary>
+            <p class="answer">A kalóriákat az óra becsüli a pulzusból; a Heat Dip nem számolja őket.</p>
+          </details>
+          <details>
+            <summary><h3>Működik telefon nélkül?</h3></summary>
+            <p class="answer">Igen. A mentés az órán történik, így a telefon a szekrényben maradhat. A tevékenység akkor szinkronizálódik a Garmin Connecttel, amikor az óra legközelebb csatlakozik a telefonhoz. A telefonra a telepítéshez és a próba utáni fizetéshez van szükség.</p>
+          </details>
+          <details>
+            <summary><h3>Mely órák támogatottak?</h3></summary>
+            <p class="answer">Több mint 130 Garmin óra Connect IQ 3.0-val vagy újabbal: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover és mások. Nagyon régi modellek, például a Forerunner 920XT, nem támogatottak. Ellenőrizd a saját modelled.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan illik össze a Heat Dip a Cold Dippel?</h3></summary>
+            <p class="answer">Testvéralkalmazások. A Heat Dip a hőt rögzíti: szaunát, hűtést és pihenést. A Cold Dip egy igazi jeges fürdést, hideg medencét vagy téli merülést rögzít. A kontrasztterápiához mindkettőt használod — a hőt itt, a hideget a Cold Dipben. A Cold Dip már bent van a Connect IQ Store-ban.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="watches"
+      data-i18n-supported="Támogatott"
+      data-i18n-copy="Másolás"
+      data-i18n-copied="Másolva"
+      data-i18n-gmail="Írás Gmailben"
+      data-i18n-more="Még {n} találat — írj egy kicsit többet a lista szűkítéséhez."
+      data-i18n-not-found="Ez a modell nincs a támogatott órák listáján."
+      data-i18n-not-found-body="A Heat Dip csak Connect IQ 3.0 vagy újabb Garmin órákon fut."
+      data-i18n-legacy="Ez egy régebbi óra Connect IQ 1.x vagy 2.x rendszerrel, ezért a Heat Dip nem indul el rajta. Hiányoznak a szükséges funkciók, és nincs elég memória."
+      data-i18n-ask="Kérdezd meg, hozzáadható-e ez az óra"
+      data-i18n-ask-subject="Heat Dip – támogatott ez az óra?"
+      data-i18n-empty="Kezdd el beírni a modell nevét, hogy lásd, támogatott-e.">
+      <div class="wrap">
+        <h2 class="sec-title">Működik a te órádon?</h2>
+        <p class="sec-lead">Keresd a modelled. A lista megegyezik azzal a 133 órával, amelyet a Cold Dip is támogat.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Óramodell</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="pl. Venu 2 Plus vagy Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Nagyon régi Connect IQ 1.x órák, például a Forerunner 920XT, nem támogathatók.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Az órán</h2>
+        <p class="sec-lead">Az indítóképernyőtől az összefoglalóig, Venu 2 Plus órán rögzítve a Garmin-szimulátorban.</p>
+        <div class="gallery">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="720" height="900" alt="Heat Dip - Saunowanie egy Garmin Venu 2 Plus órán: indítóképernyő és 14 napos próbaidőszak" loading="lazy" decoding="async">
+            <figcaption>Készen áll a kezdésre</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/sauna.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: időmérő és pulzus egy szaunakör alatt" loading="lazy" decoding="async">
+            <figcaption>A szaunában</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/cooling.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: hűtési szakasz, időmérő és ivási emlékeztető" loading="lazy" decoding="async">
+            <figcaption>Hűtés</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/temp.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: a szaunahőmérséklet megadása" loading="lazy" decoding="async">
+            <figcaption>Szaunahőmérséklet</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/summary.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: az alkalom összefoglalója a Garmin Connectbe mentés előtt" loading="lazy" decoding="async">
+            <figcaption>Összefoglaló</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/endmenu.webp" width="720" height="900" alt="Heat Dip egy Garmin Venu 2 Plus órán: befejező menü és mentés a Garmin Connectbe" loading="lazy" decoding="async">
+            <figcaption>Az alkalom mentése</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="További biztonsági tippek">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Vigyázz magadra</h2>
+          <p class="sec-lead">A hő komoly dolog. Ezek általános emlékeztetők, nem orvosi tanácsok. Te döntöd el, mikor mész be, és mikor jössz ki.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Az óra hőmérséklethatárai</h3>
+              <p>A Garmin órákat általában kb. 45–60 °C-ra tervezik, modelltől függően. A szauna levegője gyakran 80–100 °C vagy magasabb. A hő károsíthatja az órát. Érdemes közvetlenül az ajtón kívül hagyni — a Heat Dip tovább viheti az időmérőt. Ha a szaunában viseled, azt saját felelősségedre teszed. Nézd meg a modelled kézikönyvét.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ne maradj túl sokáig</h3>
+              <p>Gyere ki, amint érzed, hogy ideje van — szédülés, hányinger, erős pulzus, zavartság, vagy egyszerűen az az érzés, hogy elég. A Heat Dip emlékeztethet egy általad beállított időkorlátra a hőben. Ez egy időmérő, nem ítélet arról, hogy egy adott idő biztonságos. Az alkalmazás soha nem mondja, hogy biztonságos bent maradni.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Igyál vizet</h3>
+              <p>A szaunában folyadékot veszítesz. Tartsd kéznél a vizet a szünetekre. Az alkalmazás emlékeztethet, hogy igyál — a szünetekben vagy az alkalom után. Ez nem helyettesíti a józan észt, és nem orvosi tanács.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nem orvostechnikai eszköz</h3>
+              <p>A Heat Dip alkalomrögzítő alkalmazás, nem orvostechnikai eszköz, és nem ad orvosi tanácsot. Nem tudja megmondani, hogy a szauna biztonságos-e neked. Ha betegséged van, terhes vagy, vagy bizonytalan vagy, előbb kérdezz meg egy szakembert.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ne légy egyedül, amikor számít</h3>
+              <p>Egy forró szaunában, és különösen nagyon hideg vízzel való kontrasztban, biztonságosabb, ha valaki segíthet, ha valami rosszul sül el.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Hűtsd le magad nyugodtan</h3>
+              <p>A hő után hűtsd le magad úgy, ahogy neked való — zuhany, hűvösebb levegő, vagy ha már tudod, mit csinálsz, egy rövid hideg merülés. Olvasd el a szaunáról és a jeges fürdésről szóló útmutatót, mielőtt kombinálnád őket.</p>
+            </article>
+            <article class="safety-item">
+              <h3>A te döntésed, a te kockázatod</h3>
+              <p>Az első indításkor az alkalmazás figyelmeztetést mutat a hőről és az óra határairól. Az alkalmazás használata és az óra viselése a szaunában saját felelősségre történik.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="pro-band" data-mfold="Az összes lépés mutatása">
+      <div class="wrap">
+        <div class="face-copy">
+          <span class="badge" data-store-soon>Hamarosan a Connect IQ Store-ban</span>
+          <h2 class="sec-title">Minden funkció benne van</h2>
+          <p class="local-name">14 nap ingyen, utána egyszeri fizetés</p>
+          <p class="sec-lead">Nincs ingyenes és Pro felosztás. Megkapod a teljes alkalmazást: köröket, pulzust, hőmérsékletet, előzményeket, biztonsági eszközöket, a kontrasztprotokollt és minden mást ezen az oldalon.</p>
+          <p class="face-price">2,99 $ <small>egyszer, plusz áfa, ahol felszámítják · 14 nap ingyen</small></p>
+          <p class="cta-row">
+            <a class="btn btn-pro" href="#notify">14 nap ingyen, utána egyszer 2,99 $</a>
+            <a class="btn" data-store hidden href="#">Szerezd be a Connect IQ-ból</a>
+            <a class="btn btn-ghost" data-unlock hidden href="#">Feloldás a telefonon</a>
+          </p>
+          <p class="price-note">A fizetés a KiezelPayen keresztül történik. A próba után az óra egy 6 jegyű kódot mutat. Írd be a telefonon a <a href="https://kzl.io/heat-dip" data-unlock rel="noopener" target="_blank">kzl.io/heat-dip</a> oldalon, és fizess egyszer kártyával vagy PayPallal. Tartsd a telefonod a közelben, a Garmin Connecttel és a Bluetooth-szal bekapcsolva: az alkalmazás ezen a kapcsolaton keresztül oldódik fel, általában néhány perc alatt.</p>
+          <h3>Benne van, mindenkinek</h3>
+          <ul class="included-list">
+              <li>Időmérők szaunához, hűtéshez és pihenéshez, plusz körszámláló</li>
+              <li>Élő pulzus, átlagok, csúcsok és opcionális zónariasztások</li>
+              <li>Szaunahőmérséklet — megadva vagy Tempe szenzorról</li>
+              <li>Általad beállított időkorlát a hőben, és ivási emlékeztetők</li>
+              <li>„Az óra az ajtón kívül marad” mód</li>
+              <li>Az alkalom szaunatevékenységként mentődik a Garmin Connectbe</li>
+              <li>Előzmények, heti célok és rekordok</li>
+              <li>Kontrasztprotokoll és utalás a Cold Dipre a jeges fürdéshez</li>
+              <li>17 nyelv és több mint 130 Garmin óra</li>
+              <li>Nincs előfizetés</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" data-mfold="Korábbi verziók">
+      <div class="wrap">
+        <h2 class="sec-title">Újdonságok</h2>
+        <p class="sec-lead">Az első nyilvános verzió úton van a Connect IQ Store-ba.</p>
+        <article class="card">
+          <h3>1.0-s verzió — hamarosan</h3>
+          <p>Az első kiadásban benne van a teljes alkalomidőmérő, a pulzus, a szaunahőmérséklet, az előzmények, a biztonsági eszközök, a kontrasztprotokoll és a 14 napos próba, utána egyszeri feloldás 2,99 $-ért. Ez az oldal akkor kezdi listázni a változásokat, amikor az alkalmazás bent lesz a boltban.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="guides">
+      <div class="wrap">
+        <h2 class="sec-title">Szaunaútmutatók</h2>
+        <p class="sec-lead">Rövid, gyakorlati megjegyzések — általános tippek, nem orvosi tanácsok.</p>
+        <div class="features">
+          <article class="card"><h3><a href="../hu/utmutatok/lehet-e-garmint-viselni-a-szaunaban.html">Viselhető a Garmin a szaunában?</a></h3><p>Mit jelentenek általában a hőmérséklethatárok, és hogyan futhat a Heat Dip, amíg az óra az ajtón kívül marad.</p></article>
+          <article class="card"><h3><a href="../hu/utmutatok/szaunakörök-es-szunetek.html">Szaunakörök és szünetek</a></h3><p>Hogyan épül fel általában egy látogatás: hő, hűtés és pihenés — és hogyan segítenek az alkalmazás időmérői anélkül, hogy megmondanák, mi „biztonságos”.</p></article>
+          <article class="card"><h3><a href="../hu/utmutatok/szauna-es-jeges-furdes.html">Szauna és jeges fürdés</a></h3><p>Kontrasztterápia két testvéralkalmazással: Heat Dip a hőhöz, Cold Dip egy igazi jeges fürdéshez.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="notify" class="request notify">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Szólj, ha bent lesz a boltban</h2>
+          <p class="sec-lead">A Heat Dip még nincs a Connect IQ Store-ban. Hagyd itt az e-mailed, és egyszer írok, amikor elérhető lesz — vagy amikor kész egy másik órához készült változat.</p>
+          <form class="cd-form notify-form" data-cd-form="notify" novalidate
+            data-msg-ok="Köszönöm! Írok, amikor kész."
+            data-msg-err="A küldés nem sikerült. Próbáld újra, vagy írj a lukasz.pszenny@gmail.com címre."
+            data-msg-email="Adj meg egy érvényes e-mail-címet."
+            data-msg-pick="Válassz egy lehetőséget."
+            data-msg-sending="Küldés…">
+            <fieldset class="nf-platforms">
+              <legend>Miről szeretnél értesítést?</legend>
+              <label class="nf-chip"><input type="radio" name="platform" value="garmin" data-label="Garmin" checked><span>Garmin — amikor a Heat Dip bent lesz a Connect IQ-ban</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="apple" data-label="Apple Watch"><span>Apple Watch</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="wearos" data-label="Wear OS"><span>Wear OS</span></label>
+              <label class="nf-chip"><input type="radio" name="platform" value="inny" data-label="Other"><span>Másik óra</span></label>
+            </fieldset>
+            <div class="nf-fields">
+              <label class="nf-field"><span>E-mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+              <label class="nf-field"><span>Óramodell (nem kötelező)</span><input type="text" name="model" maxlength="120" autocomplete="off"></label>
+            </div>
+            <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn nf-submit">Értesíts</button>
+            <p class="nf-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="search-note nf-privacy">A címet csak ehhez az egy üzenethez őrzöm meg. Nincs hírlevél. Írj, és törlöm. Inkább egy sima e-mailt küldenél? <a class="nf-mail" href="mailto:lukasz.pszenny@gmail.com?subject=Heat%20Dip%20%E2%80%93%20notify%20me">lukasz.pszenny@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clubs" class="clubs">
+      <div class="wrap">
+        <div class="clubs-box">
+          <div class="clubs-copy">
+            <h2 class="sec-title">Szaunakluboknak</h2>
+            <p class="sec-lead">Szaunát, spát vagy klubot vezetsz? Nyugodtan megoszthatod a Heat Dipet a vendégekkel. Az alábbi szöveg és képek készen állnak a közzétételre, amikor az alkalmazás bent lesz a boltban.</p>
+            <label class="share-label" for="club-text">Másolható szöveg</label>
+            <textarea id="club-text" class="share-text" rows="6" readonly>🧖 Szaunakörök a Garmin órán? A Heat Dip - Saunowanie méri a hő-, hűtő- és pihenőköröket, követi a pulzust és a szaunahőmérsékletet, és szaunatevékenységként menti az alkalmat a Garmin Connectbe. 14 nap ingyen, utána egyszeri 2,99 $. A Cold Dip testvéralkalmazása — jeges fürdéshez a szauna után. 👉 https://lukaszpszenny.github.io/HeatDip/</textarea>
+            <p class="cta-row clubs-actions">
+              <button type="button" class="btn" data-copy-target="club-text">Szöveg másolása</button>
+              <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – sauna club&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">Írj a klubodról</a>
+            </p>
+          </div>
+          <div class="clubs-media">
+            <a class="share-dl" href="../assets/img/share/og-hu.jpg" download="heatdip-hu-1200x630.jpg">
+              <img src="../assets/img/share/og-hu.jpg" width="1200" height="630" alt="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra" loading="lazy" decoding="async">
+              <span>⬇ Kép letöltése 1200×630 (linkes bejegyzés)</span>
+            </a>
+            <a class="share-dl share-dl-post" href="../assets/img/share/heatdip-post-hu.jpg" download="heatdip-post-hu.jpg">
+              <img src="../assets/img/share/heatdip-post-hu.jpg" width="720" height="900" alt="Heat Dip - Saunowanie – szaunaalkalmazás Garmin órákra" loading="lazy" decoding="async">
+              <span>⬇ Kép letöltése 4:5 (hírfolyam-bejegyzés)</span>
+            </a>
+          </div>
+        </div>
+        <div class="clubs-offers">
+          <article class="card clubs-offer">
+            <h3>Az öltözőbe vagy a faliújságra</h3>
+            <p>Használd a megosztható képeket, vagy írj, ha QR-kódos plakátot szeretnél, amikor az alkalmazás nyilvános lesz.</p>
+          </article>
+        </div>
+        <form class="cd-form club-form" data-cd-form="klub" novalidate
+          data-msg-ok="Köszönöm! A megadott címre válaszolok."
+          data-msg-err="A küldés nem sikerült. Próbáld újra, vagy írj a lukasz.pszenny@gmail.com címre."
+          data-msg-email="Adj meg egy érvényes e-mail-címet."
+          data-msg-pick=""
+          data-msg-sending="Küldés…">
+          <h3>Írj a klubodról</h3>
+          <input type="hidden" name="platform" value="klub">
+          <div class="nf-fields">
+            <label class="nf-field"><span>E-mail</span><input type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254"></label>
+            <label class="nf-field"><span>A klub vagy a szauna neve</span><input type="text" name="model" maxlength="120" autocomplete="organization"></label>
+          </div>
+          <label class="nf-field nf-field-wide"><span>Üzenet</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+          <input class="nf-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn nf-submit">Küldés</button>
+          <p class="nf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="request" id="contact"
+      data-i18n-copy="Másolás"
+      data-i18n-copied="Másolva"
+      data-i18n-gmail="Írás Gmailben">
+      <div class="wrap">
+        <div class="request-box">
+          <h2 class="sec-title">Heat Dipet szeretnél egy másik órára?</h2>
+          <p class="sec-lead">Ötleted, kérdésed van, vagy olyan órád, amelyik nem Garmin? Írj, és mondd el, milyen órát használsz.</p>
+          <div class="interest-row">
+            <a class="btn" href="#notify" data-notify-platform="apple">Apple Watchra szeretném</a>
+            <a class="btn btn-ghost" href="#notify" data-notify-platform="inny">Másik órát használok</a>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-ghost" href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip – another watch or an idea&amp;body=Hi%20%C5%81ukasz%2C%0A%0A">Írás Łukasznek</a>
+            <a class="btn btn-ghost" data-store hidden href="#" rel="noopener" target="_blank">Írj értékelést</a>
+          </div>
+          <p class="search-note">Ha a Heat Dip bent lesz a Connect IQ-ban, egy értékelés sokat segít — köszönöm!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>© 2026 Łukasz Pszenny, Bydgoszcz, Lengyelország</p>
+        <address><a href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip">lukasz.pszenny@gmail.com</a></address>
+      </div>
+      <p class="footer-guides">Szaunaútmutatók: <a href="../hu/utmutatok/lehet-e-garmint-viselni-a-szaunaban.html">Viselhető a Garmin a szaunában?</a> · <a href="../hu/utmutatok/szaunakörök-es-szunetek.html">Szaunakörök és szünetek</a> · <a href="../hu/utmutatok/szauna-es-jeges-furdes.html">Szauna és jeges fürdés</a> · <a href="../hu/szauna-alkalmazas-garmin/">Szaunaalkalmazás Garminra</a> · <a href="../hu/adatvedelem.html">Adatvédelem</a> · <a href="https://lukaszpszenny.github.io/ColdDip/" rel="noopener" target="_blank">Cold Dip — jeges fürdés és téli merülés</a></p>
+      <p class="privacy" data-counter-text="Ez a webhely anonim módon számolja a látogatásokat GoatCounterrel, sütik és személyes adatok nélkül — a böngészőben csak a nyelv választása mentődik el, ha azt módosítod.">A Heat Dip nem gyűjt személyes adatokat saját szerverekre. Az alkalmak az órán maradnak, szinkronizálás után pedig a Garmin Connectben. A próba utáni fizetést a KiezelPay kezeli. <span data-privacy-site>Ez a webhely nem használ követést vagy elemző sütiket — a böngészőben csak a nyelv választása mentődik el, ha azt módosítod.</span></p>
+    </div>
+  </footer>
+  <script src="../assets/js/config.js?v=20261130a"></script>
+  <script src="../assets/js/devices.js?v=20261124p"></script>
+  <script src="../assets/js/app.js?v=20261130a"></script>
+  <script src="../assets/js/lang.js?v=20261130a"></script>
+  <script src="../assets/js/extras.js?v=20261130a"></script>
+</body>
+</html>

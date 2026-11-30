@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saunovací aplikace pro Garmin – Heat Dip - Saunowanie</title>
+  <meta name="description" content="Heat Dip - Saunowanie je aplikace Garmin Connect IQ na saunovací seance. Měří kola tepla, ochlazení a odpočinku, sleduje tep, nechá vás zadat teplotu sauny a uloží návštěvu do Garmin Connect jako aktivitu sauny.">
+  <meta name="author" content="Łukasz Pszenny">
+  <meta name="theme-color" content="#140a07">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heat Dip - Saunowanie">
+  <meta property="og:title" content="Saunovací aplikace pro Garmin – Heat Dip - Saunowanie">
+  <meta property="og:description" content="Heat Dip - Saunowanie je aplikace Garmin Connect IQ na saunovací seance. Měří kola tepla, ochlazení a odpočinku, sleduje tep, nechá vás zadat teplotu sauny a uloží návštěvu do Garmin Connect jako aktivitu sauny.">
+  <meta property="og:url" content="https://lukaszpszenny.github.io/HeatDip/cs/sauna-aplikace-garmin/">
+  <meta property="og:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-cs.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="hu_HU">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="lt_LT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Saunovací aplikace pro Garmin – Heat Dip - Saunowanie">
+  <meta name="twitter:description" content="Heat Dip - Saunowanie je aplikace Garmin Connect IQ na saunovací seance. Měří kola tepla, ochlazení a odpočinku, sleduje tep, nechá vás zadat teplotu sauny a uloží návštěvu do Garmin Connect jako aktivitu sauny.">
+  <meta name="twitter:image" content="https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-cs.jpg">
+  <meta name="twitter:image:alt" content="Heat Dip - Saunowanie – saunovací aplikace pro Garmin">
+  <link rel="canonical" href="https://lukaszpszenny.github.io/HeatDip/cs/sauna-aplikace-garmin/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://lukaszpszenny.github.io/HeatDip/sitemap.xml">
+  <link rel="icon" href="../../assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../../assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../../site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Heat Dip - Saunowanie">
+  <link rel="alternate" hreflang="en" href="https://lukaszpszenny.github.io/HeatDip/sauna-app-garmin/">
+  <link rel="alternate" hreflang="pl" href="https://lukaszpszenny.github.io/HeatDip/pl/aplikacja-do-sauny-garmin/">
+  <link rel="alternate" hreflang="de" href="https://lukaszpszenny.github.io/HeatDip/de/sauna-app-garmin/">
+  <link rel="alternate" hreflang="cs" href="https://lukaszpszenny.github.io/HeatDip/cs/sauna-aplikace-garmin/">
+  <link rel="alternate" hreflang="sk" href="https://lukaszpszenny.github.io/HeatDip/sk/sauna-aplikacia-garmin/">
+  <link rel="alternate" hreflang="fi" href="https://lukaszpszenny.github.io/HeatDip/fi/sauna-sovellus-garmin/">
+  <link rel="alternate" hreflang="nb" href="https://lukaszpszenny.github.io/HeatDip/nb/sauna-app-garmin/">
+  <link rel="alternate" hreflang="sv" href="https://lukaszpszenny.github.io/HeatDip/sv/bastu-app-garmin/">
+  <link rel="alternate" hreflang="es" href="https://lukaszpszenny.github.io/HeatDip/es/app-sauna-garmin/">
+  <link rel="alternate" hreflang="ru" href="https://lukaszpszenny.github.io/HeatDip/ru/prilozhenie-sauna-garmin/">
+  <link rel="alternate" hreflang="uk" href="https://lukaszpszenny.github.io/HeatDip/uk/zastosunok-sauna-garmin/">
+  <link rel="alternate" hreflang="da" href="https://lukaszpszenny.github.io/HeatDip/da/sauna-app-garmin/">
+  <link rel="alternate" hreflang="fr" href="https://lukaszpszenny.github.io/HeatDip/fr/appli-sauna-garmin/">
+  <link rel="alternate" hreflang="nl" href="https://lukaszpszenny.github.io/HeatDip/nl/sauna-app-garmin/">
+  <link rel="alternate" hreflang="hu" href="https://lukaszpszenny.github.io/HeatDip/hu/szauna-alkalmazas-garmin/">
+  <link rel="alternate" hreflang="it" href="https://lukaszpszenny.github.io/HeatDip/it/app-sauna-garmin/">
+  <link rel="alternate" hreflang="lt" href="https://lukaszpszenny.github.io/HeatDip/lt/pirties-programa-garmin/">
+  <link rel="alternate" hreflang="x-default" href="https://lukaszpszenny.github.io/HeatDip/sauna-app-garmin/">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261130a">
+  <script>
+  (function () {
+    var LANGS = ["en", "pl", "de", "cs", "sk", "fi", "nb", "sv", "es", "ru", "uk", "da", "fr", "nl", "hu", "it", "lt"];
+    var parts = location.pathname.split("/").filter(Boolean);
+    if (parts.length && parts[parts.length - 1] === "index.html") parts.pop();
+    // drop language folder
+    if (parts.length && LANGS.indexOf(parts[parts.length - 1]) !== -1) parts.pop();
+    // drop trailing known leaf folders for this page? keep host+repo root only
+    var rootUrl = location.origin + "/" + (parts.length ? parts.join("/") + "/" : "");
+    // For GitHub project pages the last remaining part is the repo name; that's correct.
+    function abs(lang, rel) {
+      var base = (!lang || lang === "en" || lang === "x-default") ? rootUrl : rootUrl + lang + "/";
+      return base + (rel || "");
+    }
+    // Static hreflang already has full URLs; leave them when opened as a file.
+    if (location.protocol === "file:") return;
+  })();
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "Saunovací aplikace pro Garmin",
+  "description": "Heat Dip - Saunowanie je aplikace Garmin Connect IQ na saunovací seance. Měří kola tepla, ochlazení a odpočinku, sleduje tep, nechá vás zadat teplotu sauny a uloží návštěvu do Garmin Connect jako aktivitu sauny.",
+  "inLanguage": "cs",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": {
+    "@type": "Person",
+    "name": "Łukasz Pszenny"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Łukasz Pszenny"
+  },
+  "mainEntityOfPage": "https://lukaszpszenny.github.io/HeatDip/cs/sauna-aplikace-garmin/",
+  "image": "https://lukaszpszenny.github.io/HeatDip/assets/img/share/og-cs.jpg"
+}
+  </script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <a class="skip" href="#main">Přejít k obsahu</a>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="../../cs/" aria-label="Heat Dip">
+        <img src="../../assets/img/logo.webp" width="36" height="36" alt="" decoding="async">
+        Heat Dip
+      </a>
+      <nav class="nav">
+        <a href="../../cs/#features">Funkce</a>
+        <a class="nav-pro" href="../../cs/#price">Cena</a>
+        <a href="../../cs/#watches">Hodinky</a>
+        <a href="../../cs/#howto">Jak na to</a>
+        <a href="../../cs/#guides">Průvodce</a>
+        <a href="../../cs/#contact">Kontakt</a>
+      </nav>
+      <a class="header-cta" data-store-soon href="../../cs/#notify">Již brzy</a><a class="header-cta" data-store hidden href="#" rel="noopener" target="_blank">Stáhnout aplikaci</a>
+      <details class="lang">
+        <summary aria-label="Jazyk: čeština"><img class="lang-flag" src="../../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13"><span>Čeština</span></summary>
+        <ul class="lang-panel"><li><a href="../../sauna-app-garmin/" hreflang="en" lang="en"><img class="lang-flag" src="../../assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a></li><li><a href="../../pl/aplikacja-do-sauny-garmin/" hreflang="pl" lang="pl"><img class="lang-flag" src="../../assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a></li><li><a href="../../de/sauna-app-garmin/" hreflang="de" lang="de"><img class="lang-flag" src="../../assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a></li><li><a href="../../cs/sauna-aplikace-garmin/" hreflang="cs" lang="cs" aria-current="page"><img class="lang-flag" src="../../assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a></li><li><a href="../../sk/sauna-aplikacia-garmin/" hreflang="sk" lang="sk"><img class="lang-flag" src="../../assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a></li><li><a href="../../fi/sauna-sovellus-garmin/" hreflang="fi" lang="fi"><img class="lang-flag" src="../../assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a></li><li><a href="../../nb/sauna-app-garmin/" hreflang="nb" lang="nb"><img class="lang-flag" src="../../assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a></li><li><a href="../../sv/bastu-app-garmin/" hreflang="sv" lang="sv"><img class="lang-flag" src="../../assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a></li><li><a href="../../es/app-sauna-garmin/" hreflang="es" lang="es"><img class="lang-flag" src="../../assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a></li><li><a href="../../ru/prilozhenie-sauna-garmin/" hreflang="ru" lang="ru"><img class="lang-flag" src="../../assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a></li><li><a href="../../uk/zastosunok-sauna-garmin/" hreflang="uk" lang="uk"><img class="lang-flag" src="../../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a></li><li><a href="../../da/sauna-app-garmin/" hreflang="da" lang="da"><img class="lang-flag" src="../../assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a></li><li><a href="../../fr/appli-sauna-garmin/" hreflang="fr" lang="fr"><img class="lang-flag" src="../../assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a></li><li><a href="../../nl/sauna-app-garmin/" hreflang="nl" lang="nl"><img class="lang-flag" src="../../assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a></li><li><a href="../../hu/szauna-alkalmazas-garmin/" hreflang="hu" lang="hu"><img class="lang-flag" src="../../assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a></li><li><a href="../../it/app-sauna-garmin/" hreflang="it" lang="it"><img class="lang-flag" src="../../assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a></li><li><a href="../../lt/pirties-programa-garmin/" hreflang="lt" lang="lt"><img class="lang-flag" src="../../assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a></li></ul>
+      </details>
+    </div>
+  </header>
+  <main id="main" class="guide-page">
+    <article class="wrap">
+      <p class="guide-crumbs"><a href="../../cs/">Heat Dip</a> › Saunovací aplikace pro Garmin</p>
+      <h1>Saunovací aplikace pro Garmin</h1>
+      <p class="guide-meta">Doporučuje Łukasz Pszenny z Bydhoště v Polsku.</p>
+
+<p class="guide-lead">Heat Dip - Saunowanie je aplikace Garmin Connect IQ na saunovací seance. Měří kola tepla, ochlazení a odpočinku, sleduje tep, nechá vás zadat teplotu sauny a uloží návštěvu do Garmin Connect jako aktivitu sauny.</p>
+<h2>K čemu aplikace je</h2>
+<p>Návštěva sauny není běh ani plavání. Heat Dip je postavená na schématu, které většina lidí už používá: čas v teple, ochlazení, odpočinek a další kolo. Seance se ukládá jako samostatná aktivita, takže nevypadá jako kardiotrénink, který navyšuje zátěž.</p>
+<h2>Co vidíte na hodinkách</h2>
+<p>Velké číslice časovače fáze, číslo kola, tep naživo a teplota sauny, kterou jste zadali. Fázi měníte tlačítkem LAP. Hodinky můžete nechat mimo kabinu a časovač přesto poběží.</p>
+<h2>Jak seance vypadá v Garmin Connect</h2>
+<p>Po uložení se aktivita synchronizuje s Garmin Connect. Otevřete ji, přejděte na Statistiky a sjeďte do sekce Connect IQ: kola, čas v teple, čas přestávek, tep a teplota.</p>
+<h2>Jak ji nainstalovat</h2>
+<p>Až bude Heat Dip v obchodě Connect IQ, otevřete aplikaci Connect IQ v telefonu, vyhledejte Heat Dip a nainstalujte ji na hodinky. Není na Google Play ani v App Store.</p>
+<h2>Cena</h2>
+<p>Všechny funkce jsou v ceně. Máte 14 dní zdarma, poté jednorázově 2,99 $ (plus DPH, pokud se uplatňuje), placené přes KiezelPay v telefonu na kzl.io/heat-dip. Bez předplatného.</p>
+<h2>Bezpečnost</h2>
+<p>Vzduch v sauně je často teplejší než rozsah, který Garmin pro hodinky uvádí. Přečtěte si průvodce o nošení Garminu v sauně a upozornění na horko v aplikaci. Heat Dip není zdravotnický prostředek. Sami rozhodujete, kdy vejít a kdy vyjít. <a href="../../cs/pruvodce/lze-nosit-garmin-v-saune.html">Lze nosit Garmin v sauně?</a></p>
+<h2>Stáhnout aplikaci</h2>
+<p>Heat Dip je na cestě do obchodu Connect IQ. Můžete si také přečíst o sesterské aplikaci Cold Dip na otužování a zimní plavání. <a href="https://lukaszpszenny.github.io/ColdDip/" rel="noopener" target="_blank">Cold Dip</a>.</p>
+
+      <aside class="guide-cta">
+        <h2>Měřte návštěvy sauny na hodinkách Garmin</h2>
+        <p>Heat Dip - Saunowanie zaznamenává saunu, ochlazení a odpočinek, s tepem a teplotou, kterou zadáte, a uloží seanci do Garmin Connect. 14 dní zdarma, poté jednorázově 2,99 $.</p>
+        <p class="cta-row"><a class="btn" data-store-soon href="../../cs/#notify">Již brzy</a> <a class="btn" data-store hidden href="#" rel="noopener" target="_blank">Stáhnout aplikaci</a> <a class="btn btn-ghost" href="../../cs/">O aplikaci</a></p>
+      </aside>
+      <nav class="guide-related" aria-label="Další průvodce">
+        <h2>Další průvodce</h2>
+        <ul><li><a href="../../cs/pruvodce/lze-nosit-garmin-v-saune.html">Lze nosit Garmin v sauně?</a></li><li><a href="../../cs/pruvodce/kola-a-pauzy-v-saune.html">Kola a pauzy v sauně</a></li><li><a href="../../cs/pruvodce/sauna-a-otuzovani.html">Sauna a otužování</a></li></ul>
+      </nav>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>© 2026 Łukasz Pszenny, Bydhošť, Polsko</p>
+        <address><a href="mailto:lukasz.pszenny@gmail.com?subject=Heat Dip">lukasz.pszenny@gmail.com</a></address>
+      </div>
+      <p class="privacy" data-counter-text="Tento web počítá návštěvy anonymně přes GoatCounter, bez cookies a bez osobních údajů — v prohlížeči se uloží jen jazyková volba, pokud ji změníte."><span data-privacy-site>Tento web nepoužívá sledovací nástroje ani analytické cookies — v prohlížeči se uloží jen jazyková volba, pokud ji změníte.</span> · <a href="../../cs/soukromi.html">Soukromí</a></p>
+    </div>
+  </footer>
+  <script src="../../assets/js/config.js?v=20261130a"></script>
+  <script src="../../assets/js/lang.js?v=20261130a"></script>
+  <script src="../../assets/js/extras.js?v=20261130a"></script>
+</body>
+</html>

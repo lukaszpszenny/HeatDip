@@ -32,12 +32,12 @@ UNLOCK_URL = "https://kzl.io/heat-dip"
 UNLOCK_LABEL = "kzl.io/heat-dip"
 ASSET_V = "20261130a"
 FLAG_V = "20261127l"
-CSS_V = "20261130a"
+CSS_V = "20261130b"
 JS_CONFIG_V = "20261130a"
 JS_DEVICES_V = "20261124p"
 JS_APP_V = "20261130a"
 JS_LANG_V = "20261130a"
-JS_EXTRAS_V = "20261130a"
+JS_EXTRAS_V = "20261130b"
 
 # lang, native name, flag file (without ext), og locale
 LANGS = [

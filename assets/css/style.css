@@ -2446,3 +2446,181 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 .privacy-page h1 { margin: 0 0 8px; }
 .privacy-page h2 { margin: 28px 0 8px; font-size: 1.15rem; }
 .privacy-page .guide-meta { color: var(--muted); margin: 0 0 24px; }
+
+/* ===== 2026-11-30 mobile audit: hamburger, header, tap targets, download bar ===== */
+
+/* Always show the Heat Dip name next to the logo on narrow phones */
+@media (max-width: 419px) {
+  .brand { font-size: 1.02rem !important; gap: 8px !important; }
+}
+
+/* Hamburger + drawer. On desktop the wrapper is display:contents so header layout is unchanged. */
+.nav-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  display: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  margin-left: 8px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(42, 22, 16, 0.7);
+  color: var(--snow);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+.nav-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.nav-toggle:hover { background: var(--ice-soft); }
+.nav-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  background: rgba(10, 5, 3, 0.62);
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 799px) {
+  .nav-toggle { display: inline-flex; }
+  .lang { margin-left: auto; }
+  /* Hide inline nav / header CTA; they move into the drawer. */
+  .header .wrap > .nav,
+  .header .wrap > .header-cta { display: none; }
+  .nav-drawer {
+    display: none;
+    position: fixed;
+    top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+    left: 0;
+    right: 0;
+    z-index: 1002;
+    max-height: calc(100dvh - var(--header-h) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    padding: 10px 16px calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+  body.is-nav-open { overflow: hidden; }
+  body.is-nav-open .header { z-index: 1003; }
+  body.is-nav-open .nav-drawer { display: flex; flex-direction: column; gap: 4px; }
+  body.is-nav-open .nav-backdrop,
+  .nav-backdrop.is-on { display: block !important; }
+  .nav-drawer .nav {
+    display: flex !important;
+    flex-direction: column;
+    margin: 0;
+    gap: 2px;
+    min-width: 0;
+  }
+  .nav-drawer .nav a,
+  .nav-drawer .nav a.nav-pro,
+  .nav-drawer .nav a.nav-faces {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-height: 48px;
+    min-width: 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 1.02rem;
+    font-weight: 650;
+    color: var(--snow);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    animation: none;
+    gap: 8px;
+  }
+  .nav-drawer .nav a:hover,
+  .nav-drawer .nav a:focus-visible {
+    background: var(--ice-soft);
+    color: var(--snow);
+  }
+  .nav-drawer .nav a.nav-pro {
+    color: #f4deaa;
+    background: rgba(240, 201, 135, 0.08);
+    border: 1px solid rgba(240, 201, 135, 0.28);
+  }
+  .nav-drawer .header-cta:not([hidden]) {
+    display: flex !important;
+    width: 100%;
+    justify-content: center;
+    margin: 10px 0 0;
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 1.02rem;
+    border-radius: 999px;
+  }
+  .nav-drawer .header-cta[hidden] { display: none !important; }
+}
+
+@media (min-width: 800px) {
+  .nav-toggle, .nav-backdrop { display: none !important; }
+  .nav-drawer { display: contents; }
+}
+
+/* Safe areas (notched phones) */
+.header {
+  padding-top: env(safe-area-inset-top, 0px);
+  height: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+}
+body {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* Keep the screenshot note under the hero gallery on phones */
+@media (max-width: 599px) {
+  .hero > .wrap > .search-note { display: block; }
+  .hero-title h1 { font-size: clamp(1.7rem, 8.4vw, 2.25rem); }
+}
+
+/* Tap targets >= 44px */
+.skip { min-height: 44px; padding: 10px 14px; }
+.pill, a.pill { min-height: 44px; padding: 8px 12px; }
+.btn, .btn-ghost, .btn-sm, .btn-pro, .btn-xl { min-height: 44px; }
+.mail-copy, .mail-gmail, a.nf-mail, .nf-privacy a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.lang-panel { max-height: min(70vh, 28rem); overflow-y: auto; }
+@media (max-width: 799px) {
+  .mail-copy, .mail-gmail { min-height: 44px; min-width: 44px; }
+  .guide-crumbs a, .guide-more a, .guide-related a, .footer-guides a, .footer a,
+  .privacy-page a, .answer a, .price-note a, .search-note a, .sister-line a, .howto-link a {
+    display: inline-block;
+    padding: 8px 6px;
+    min-height: 44px;
+    min-width: 44px;
+    line-height: 1.4;
+  }
+  .sister-link { min-height: 44px; }
+  a.nf-mail { min-height: 44px; padding: 8px 0; }
+}
+
+/* Pricing / features stay fully readable; no clipped columns */
+@media (max-width: 699px) {
+  #price .face-price, #price .sec-lead, #price .included-list { max-width: 100%; }
+  .included-list { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  .cta-row .btn, .cta-row .btn-pro, .cta-row .btn-ghost { width: 100%; justify-content: center; }
+}
+
+#price { scroll-margin-top: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 12px); }
+@media (max-width: 799px) {
+  .card h3 a, .guides .card a {
+    display: inline-block;
+    min-height: 44px;
+    padding: 8px 0;
+    line-height: 1.35;
+  }
+}

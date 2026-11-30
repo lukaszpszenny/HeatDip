@@ -1,4 +1,4 @@
-/* Cold Dip site extras: copy-to-clipboard for the club text, and
+/* Heat Dip site extras: copy-to-clipboard for the club text, and
    pause the short dip loop for people who prefer reduced motion,
    fold long sections on small screens, and the optional cookieless
    GoatCounter counter (off unless goatcounterCode is set in config.js). */
@@ -108,7 +108,7 @@
   if (/^[a-z0-9-]+$/.test(code)) {
     var gc = document.createElement("script");
     gc.async = true;
-    gc.src = "//gc.zgo.at/count.js";
+    gc.src = "https://gc.zgo.at/count.js";
     gc.setAttribute("data-goatcounter", "https://" + code + ".goatcounter.com/count");
     document.body.appendChild(gc);
     document.querySelectorAll("[data-counter-text]").forEach(function (p) {
@@ -311,32 +311,131 @@
   localizeStoreLinks();
   window.addEventListener("load", localizeStoreLinks);
 
-  // Phones: sticky download bar once the main hero button has scrolled out of view.
+  // Phones: sticky download / notify bar once the main hero button has scrolled away.
+  // Also shown on guide pages, where there is no hero CTA.
   (function mobileCtaBar() {
-    var hero = document.querySelector(".hero .cta-row a.btn-xl[href*='b386c269']");
-    if (!hero || !("IntersectionObserver" in window)) return;
-    var label = hero.querySelector(".btn-main");
+    if (window.matchMedia && !window.matchMedia("(max-width: 799px)").matches) return;
+    var hero = document.querySelector(".hero .cta-row a.btn-xl:not([hidden])")
+      || document.querySelector(".hero .cta-row a.btn:not([hidden])");
+    var store = hero
+      || document.querySelector(".guide-cta .cta-row a.btn:not([hidden])")
+      || document.querySelector("a.header-cta:not([hidden])");
+    if (!store) return;
+    var label = store.querySelector && store.querySelector(".btn-main");
     var bar = document.createElement("aside");
     bar.className = "mobile-cta-bar";
-    bar.setAttribute("aria-label", (label ? label.textContent : hero.textContent).trim());
+    bar.setAttribute("aria-label", (label ? label.textContent : store.textContent).trim());
     var a = document.createElement("a");
-    a.href = hero.getAttribute("href");
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.textContent = (label ? label.textContent : hero.textContent).trim();
+    var href = store.getAttribute("href") || "#notify";
+    a.href = href;
+    var ext = /^(https?:)?\/\//i.test(href) && href.indexOf(location.host) === -1;
+    if (ext) { a.target = "_blank"; a.rel = "noopener"; }
+    a.textContent = (label ? label.textContent : store.textContent).trim();
     a.tabIndex = -1;
     bar.appendChild(a);
     document.body.appendChild(bar);
     document.body.classList.add("has-mobile-cta");
-    var heroSeen = true;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { heroSeen = e.isIntersecting || e.boundingClientRect.top > 0; });
-      var on = !heroSeen;
+    function setBar(on) {
       bar.classList.toggle("is-on", on);
       a.tabIndex = on ? 0 : -1;
       bar.setAttribute("aria-hidden", on ? "false" : "true");
-    }, { threshold: 0 });
-    io.observe(hero);
+    }
+    if (hero && "IntersectionObserver" in window) {
+      var heroSeen = true;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { heroSeen = e.isIntersecting || e.boundingClientRect.top > 0; });
+        setBar(!heroSeen);
+      }, { threshold: 0 });
+      io.observe(hero);
+    } else {
+      // Guides and other inner pages: keep the bar visible so the store / notify CTA stays in reach.
+      setBar(true);
+    }
   })();
+
+  // Mobile hamburger: wrap nav + header CTAs in a drawer, add a 44px toggle.
+  (function mobileNav() {
+    var header = document.querySelector(".header");
+    var nav = header && header.querySelector(".nav");
+    if (!header || !nav) return;
+    var wrap = header.querySelector(".wrap") || header;
+    var ctas = Array.prototype.slice.call(header.querySelectorAll(".header-cta"));
+    var langBox = header.querySelector("details.lang");
+    var drawer = document.createElement("div");
+    drawer.className = "nav-drawer";
+    drawer.id = "nav-drawer";
+
+    var MENU = { en: "Menu", pl: "Menu", de: "Menü", cs: "Menu", sk: "Menu", fi: "Valikko", nb: "Meny", sv: "Meny", es: "Menú", ru: "Меню", uk: "Меню", da: "Menu", fr: "Menu", nl: "Menu", hu: "Menü", it: "Menu", lt: "Meniu" };
+    var CLOSE = { en: "Close menu", pl: "Zamknij menu", de: "Menü schließen", cs: "Zavřít menu", sk: "Zavrieť menu", fi: "Sulje valikko", nb: "Lukk meny", sv: "Stäng menyn", es: "Cerrar menú", ru: "Закрыть меню", uk: "Закрити меню", da: "Luk menu", fr: "Fermer le menu", nl: "Menu sluiten", hu: "Menü bezárása", it: "Chiudi menu", lt: "Uždaryti meniu" };
+    var lang = LANG || "en";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "nav-toggle";
+    btn.setAttribute("aria-controls", "nav-drawer");
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", MENU[lang] || "Menu");
+    var ICON_OPEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+    var ICON_CLOSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    btn.innerHTML = ICON_OPEN;
+    wrap.appendChild(btn);
+
+    var backdrop = document.createElement("button");
+    backdrop.type = "button";
+    backdrop.className = "nav-backdrop";
+    backdrop.setAttribute("aria-label", CLOSE[lang] || "Close menu");
+    backdrop.setAttribute("hidden", "");
+    document.body.appendChild(backdrop);
+
+    var lastFocus = null;
+    var mq = window.matchMedia ? window.matchMedia("(max-width: 799px)") : { matches: true, addListener: function () {} };
+    function placeNav() {
+      if (mq.matches) {
+        if (drawer.parentNode !== document.body) document.body.appendChild(drawer);
+        if (nav.parentNode !== drawer) drawer.appendChild(nav);
+        ctas.forEach(function (cta) { if (cta.parentNode !== drawer) drawer.appendChild(cta); });
+      } else {
+        setOpen(false);
+        if (langBox) {
+          wrap.insertBefore(nav, langBox);
+          ctas.forEach(function (cta) { wrap.insertBefore(cta, langBox); });
+        } else {
+          wrap.insertBefore(nav, btn);
+          ctas.forEach(function (cta) { wrap.insertBefore(cta, btn); });
+        }
+        if (drawer.parentNode) drawer.parentNode.removeChild(drawer);
+      }
+    }
+    function isOpen() { return document.body.classList.contains("is-nav-open"); }
+    function setOpen(on) {
+      document.body.classList.toggle("is-nav-open", on);
+      btn.setAttribute("aria-expanded", on ? "true" : "false");
+      btn.setAttribute("aria-label", on ? (CLOSE[lang] || "Close menu") : (MENU[lang] || "Menu"));
+      btn.innerHTML = on ? ICON_CLOSE : ICON_OPEN;
+      backdrop.classList.toggle("is-on", on);
+      if (on) backdrop.removeAttribute("hidden");
+      else backdrop.setAttribute("hidden", "");
+      if (on) {
+        lastFocus = document.activeElement;
+        document.querySelectorAll("details.lang[open]").forEach(function (el) { el.open = false; });
+        var first = drawer.querySelector("a, button");
+        if (first) first.focus();
+      } else if (lastFocus && typeof lastFocus.focus === "function") {
+        lastFocus.focus();
+      }
+    }
+    placeNav();
+    if (mq.addEventListener) mq.addEventListener("change", placeNav);
+    else if (mq.addListener) mq.addListener(placeNav);
+    btn.addEventListener("click", function () { setOpen(!isOpen()); });
+    backdrop.addEventListener("click", function () { setOpen(false); });
+    drawer.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (a) setOpen(false);
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && isOpen()) { setOpen(false); btn.focus(); }
+    });
+  })();
+
 })();
 

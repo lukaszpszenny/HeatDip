@@ -87,7 +87,7 @@ def head_common(t, lang, root, title, description, canonical, og_image, og_alt, 
 <head>
   <meta charset="utf-8">
   {first_visit_script() if lang == "en" and page_rel == "" else ""}
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{E(title)}</title>
   <meta name="description" content="{E(description)}">
   {robots_tag}<meta name="author" content="{E(AUTHOR)}">
@@ -890,7 +890,7 @@ def render_en_redirect():
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Heat Dip</title>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://lukaszpszenny.github.io/HeatDip/">
@@ -923,7 +923,7 @@ def render_404(catalogs):
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Heat Dip – page not found</title>
   <meta name="description" content="This page does not exist. Go back to the Heat Dip home page.">
   <meta name="robots" content="noindex">

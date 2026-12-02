@@ -4,10 +4,9 @@
  * window.HEATDIP_CONFIG. Leave hidden sections off until you are ready.
  *
  * storeUrl              Connect IQ store URL for Heat Dip.
- *                       Leave empty until the app is published: the site
- *                       then shows a “Coming soon to Connect IQ Store”
+ *                       Live Connect IQ listing (set 2 Dec 2026).
+ *                       Empty would show a “Coming soon to Connect IQ Store”
  *                       badge instead of a store button.
- *                       TODO: paste the live listing URL when it exists.
  *
  * unlockUrl             KiezelPay unlock page.
  *                       Live product: https://kzl.io/heat-dip
@@ -47,9 +46,9 @@ window.HEATDIP_CONFIG = {
   youtubeId: "",
   showSupport: false,
   supportUrl: "",
-  storeUrl: "", /* TODO: Connect IQ listing URL when Heat Dip is published */
+  storeUrl: "https://apps.garmin.com/apps/96ae292c-ebd3-4a0f-be77-13867fdfbe71",
   unlockUrl: "https://kzl.io/heat-dip",
-  proStoreUrl: "", /* alias of storeUrl — TODO: Connect IQ listing when published */
+  proStoreUrl: "https://apps.garmin.com/apps/96ae292c-ebd3-4a0f-be77-13867fdfbe71", /* alias of storeUrl */
   proUnlockUrl: "https://kzl.io/heat-dip", /* alias of unlockUrl */
   goatcounterCode: "", /* TODO: set to "heatdip" after creating heatdip.goatcounter.com */
   notifyUrl: "",

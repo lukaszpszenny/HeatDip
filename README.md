@@ -34,7 +34,7 @@ All feature toggles live in `window.HEATDIP_CONFIG`. Flip a flag and reload — 
 
 | Flag | Default | What it does |
 |---|---|---|
-| `storeUrl` | `""` | **TODO:** paste the Connect IQ listing URL when Heat Dip is published. Empty → “Coming soon” badges instead of store buttons. |
+| `storeUrl` | live Connect IQ listing | Store buttons on the site. Empty would show “Coming soon” badges instead. |
 | `unlockUrl` | `""` | **TODO:** paste the KiezelPay unlock URL when the product exists. |
 | `goatcounterCode` | `""` | **TODO:** create [heatdip.goatcounter.com](https://heatdip.goatcounter.com) and set this to `"heatdip"`. Empty = no counter. |
 | `notifyUrl` / `notifyKey` | `""` | Optional Supabase (or similar) endpoint for the notify/club forms. Empty = forms fall back to e-mail. Do not reuse the Cold Dip table. |

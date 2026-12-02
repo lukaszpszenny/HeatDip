@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import json
+from pathlib import Path
 
 from meta import (
     ALT_NAMES, ASSET_V, AUTHOR, CITY, COLDDIP_SITE, COLDDIP_STORE, COUNTRY,
@@ -14,6 +15,14 @@ from meta import (
 )
 
 E = html.escape
+
+FACE_STORE = "https://apps.garmin.com/apps/d3247a43-3e45-467b-ab33-db968f41af99"
+FACE_LISTINGS = json.loads((Path(__file__).parent / "i18n" / "face_listings.json").read_text(encoding="utf-8"))
+
+
+def colddip_home(lang):
+    """Cold Dip home in the same language (English lives at the site root)."""
+    return COLDDIP_SITE if lang == "en" else COLDDIP_SITE + lang + "/"
 
 def with_unlock(text):
     """Escape text, then turn kzl.io/heat-dip into a KiezelPay link."""
@@ -170,9 +179,11 @@ def header(t, lang, root, here_rel, file_for_lang, cta_href, cta_label, cta_soon
         <a href="{E(h("#features"))}">{E(t["nav_features"])}</a>
         <a class="nav-pro" href="{E(h("#price"))}">{E(t["nav_price"])}</a>
         <a href="{E(h("#watches"))}">{E(t["nav_watches"])}</a>
+        <a class="nav-faces" href="{E(h("#faces"))}">{E(t["nav_faces"])} <span class="badge-new">{E(t["nav_faces_badge"])}</span></a>
         <a href="{E(h("#howto"))}">{E(t["nav_howto"])}</a>
         <a href="{E(h("#guides"))}">{E(t["nav_guides"])}</a>
         <a href="{E(h("#contact"))}">{E(t["nav_contact"])}</a>
+        <a class="nav-sister" href="{E(colddip_home(lang))}" title="{E(t["nav_colddip_title"])}" rel="noopener" target="_blank">Cold Dip <span aria-hidden="true">❄</span></a>
       </nav>
       {store_btn}
       <details class="lang">
@@ -323,6 +334,42 @@ def icon_svg(kind):
     return f'<svg viewBox="0 0 24 24" aria-hidden="true">{paths[kind]}</svg>'
 
 
+def faces_section(t, lang, root):
+    """Heat Dip Face – Sauna watch face (same layout as the watch-face band on Cold Dip)."""
+    f = FACE_LISTINGS[lang]
+    bullets = "\n".join(f"              <li>{E(b)}</li>" for b in f["bullets"])
+    amount = t["price_amount"].replace("2.99", "3.99").replace("2,99", "3,99")
+    vat = t["price_small"].split(" · ")[0]
+    alt = "Heat Dip Face – Sauna: " + f["short"]
+    return f"""    <section id="faces" class="faces-band">
+      <div class="wrap faces-intro">
+        <h2 class="sec-title">{E(t["nav_faces"])} <span class="badge-new">{E(t["nav_faces_badge"])}</span></h2>
+      </div>
+      <section id="face" class="face-panel">
+        <div class="wrap">
+          <div class="face-grid">
+            <div class="face-copy">
+              <h2 class="sec-title">Heat Dip Face – Sauna</h2>
+              <p class="local-name">{E(f["short"])}</p>
+              <p class="sec-lead">{E(f["intro"])}</p>
+              <ul class="included-list face-bullets">
+{bullets}
+              </ul>
+              <p class="face-price">{E(amount)} <small>{E(vat)}</small></p>
+              <p class="price-note">{E(f["closing"])}</p>
+              <p class="cta-row">
+                <a class="btn" href="{FACE_STORE}" rel="noopener" target="_blank">{E(t["price_cta_store"])}</a>
+              </p>
+            </div>
+            <figure class="face-hero-clip">
+              <img src="{root}assets/img/face/heatdipface-sauna.gif?v={ASSET_V}" width="340" height="340" alt="{E(alt)}" loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+      </section>
+    </section>"""
+
+
 def homepage(t, lang):
     root = "" if lang == "en" else "../"
     here_rel = ""
@@ -454,6 +501,8 @@ def homepage(t, lang):
         </a>
       </div>
     </section>
+
+{faces_section(t, lang, root)}
 
     <section id="features">
       <div class="wrap">

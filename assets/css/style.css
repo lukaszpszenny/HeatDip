@@ -2522,7 +2522,8 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   }
   .nav-drawer .nav a,
   .nav-drawer .nav a.nav-pro,
-  .nav-drawer .nav a.nav-faces {
+  .nav-drawer .nav a.nav-faces,
+  .nav-drawer .nav a.nav-sister {
     display: flex !important;
     align-items: center;
     width: 100%;
@@ -2548,6 +2549,11 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
     color: #f4deaa;
     background: rgba(240, 201, 135, 0.08);
     border: 1px solid rgba(240, 201, 135, 0.28);
+  }
+  .nav-drawer .nav a.nav-sister {
+    color: #cfeefb;
+    background: rgba(126, 214, 240, 0.08);
+    border: 1px solid rgba(126, 214, 240, 0.28);
   }
   .nav-drawer .header-cta:not([hidden]) {
     display: flex !important;
@@ -2623,4 +2629,58 @@ body {
     padding: 8px 0;
     line-height: 1.35;
   }
+}
+
+/* ===== 2026-12-02: Heat Dip Face section + Cold Dip tab ===== */
+.face-bullets { grid-template-columns: 1fr; gap: 8px; margin: 14px 0 18px; font-size: 0.95rem; color: var(--muted); }
+.face-bullets li::before { color: var(--ember, var(--ice)); }
+.face-copy .price-note { margin: -4px 0 16px; }
+.face-hero-clip img { max-width: 420px; margin: 0 auto; }
+.nav a.nav-sister {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #cfeefb;
+  font-weight: 700;
+  background: linear-gradient(180deg, rgba(126, 214, 240, 0.2), rgba(126, 214, 240, 0.08));
+  border: 1px solid rgba(126, 214, 240, 0.45);
+  padding: 5px 10px;
+}
+.nav a.nav-sister:hover,
+.nav a.nav-sister:focus-visible {
+  color: #fff;
+  background: linear-gradient(180deg, rgba(126, 214, 240, 0.32), rgba(126, 214, 240, 0.16));
+  border-color: rgba(126, 214, 240, 0.7);
+}
+@media (min-width: 800px) and (max-width: 1099px) {
+  .nav a.nav-sister { padding: 5px 7px; font-size: 0.8rem; }
+}
+.nav a, .header-cta { white-space: nowrap; }
+@media (min-width: 1100px) and (max-width: 1360px) {
+  .header .wrap { gap: 10px; }
+  .nav { gap: 2px; }
+  .nav a { padding: 8px 7px; font-size: 0.86rem; }
+  .nav a.nav-faces, .nav a.nav-sister { padding: 5px 8px; }
+}
+@media (min-width: 800px) and (max-width: 1359px) {
+  /* Room for the Watch face and Cold Dip tabs: Guides and Contact stay in the footer. */
+  .nav a[href$="#guides"], .nav a[href$="#contact"] { display: none; }
+}
+@media (min-width: 800px) and (max-width: 999px) {
+  .nav a[href$="#howto"], .nav a[href$="#features"] { display: none; }
+  .header .wrap { gap: 8px; }
+}
+@media (min-width: 800px) and (max-width: 999px) {
+  .nav a[href$="#watches"], .nav a .badge-new { display: none; }
+}
+@media (min-width: 800px) and (max-width: 1699px) {
+  html[lang="ru"] .nav a[href$="#guides"], html[lang="ru"] .nav a[href$="#contact"],
+  html[lang="uk"] .nav a[href$="#guides"], html[lang="uk"] .nav a[href$="#contact"] { display: none; }
+}
+@media (min-width: 800px) and (max-width: 1199px) {
+  html[lang="ru"] .nav a[href$="#howto"], html[lang="uk"] .nav a[href$="#howto"],
+  html[lang="fr"] .nav a[href$="#howto"] { display: none; }
+}
+@media (min-width: 800px) and (max-width: 1199px) {
+  html[lang="ru"] .nav a[href$="#watches"], html[lang="uk"] .nav a[href$="#watches"] { display: none; }
 }

@@ -50,7 +50,7 @@ window.HEATDIP_CONFIG = {
   unlockUrl: "https://kzl.io/heat-dip",
   proStoreUrl: "https://apps.garmin.com/apps/96ae292c-ebd3-4a0f-be77-13867fdfbe71", /* alias of storeUrl */
   proUnlockUrl: "https://kzl.io/heat-dip", /* alias of unlockUrl */
-  goatcounterCode: "", /* TODO: set to "heatdip" after creating heatdip.goatcounter.com */
+  goatcounterCode: "heatdip",
   notifyUrl: "",
   notifyKey: "",
   coldDipStoreUrl: "https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0",
